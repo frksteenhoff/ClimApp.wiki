@@ -1,0 +1,1 @@
+![The European Research Area for Climate Services](era4cs.png)
