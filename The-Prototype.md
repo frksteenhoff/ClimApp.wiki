@@ -4,11 +4,14 @@
 * Login with social media (Single-sign-on, OAuth2 and social logins)
 * Connecting the app to climate information on Deutsche Wetterdienst (possibly through API)
 
+To start out, the app will be developed in Java. As we get to the final version, the app should be available for both Android and iOS devices. In order to make it easy to work with both platforms, Kotlin will be used as the bridge for conversion.
+
 ### Links
 #### Technical
 * [Social Logins](https://auth0.com/blog/how-to-authenticate-on-android-using-social-logins/)
 * [Android Developer Documentation](https://developer.android.com/index.html)
 * [Kotlin for Android Development](https://kotlinlang.org/docs/reference/android-overview.html)
+* [Kotlin tutorial](https://try.kotlinlang.org/#/Examples/Hello,%20world!/Simplest%20version/Simplest%20version.kt)
 
 #### Design/Inspiration
 * [Google's Material Icons](https://material.io/icons/)
