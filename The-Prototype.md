@@ -1,5 +1,5 @@
 ## Requirements
-* A first draft on the layout of the app
+* A first draft on the layout/desgin of the app
 * Basic user setup step (getting the required user information)
 * Login with social media (Single-sign-on, OAuth2 and social logins)
 * Connecting the app to climate information on Deutsche Wetterdienst (possibly through API)
