@@ -16,3 +16,9 @@ To start out, the app will be developed in Java. As we get to the final version,
 
 #### Design/Inspiration
 * [Google's Material Icons](https://material.io/icons/)
+
+
+
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/android.svg"     alt="android" width="40"  height="60">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/kotlin-2.svg"    alt="kotlin"  width="120" height="60">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/GitHub-Mark.png" alt="github"  width="60"  height="60">
