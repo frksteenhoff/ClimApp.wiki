@@ -11,6 +11,8 @@
 To start out, the app will be developed in Java. As we get to the final version, the app should be available for both Android and iOS devices. In order to make it easy to work with both platforms, Kotlin will be used as the bridge for conversion.
 
 ### Links
+The current status on the project is logged in [Projects](https://github.com/frksteenhoff/ClimApp/projects/1). This Kan-Ban Board shows what is in pipeline in "to do", what is currently being worked on "in progress" and what is done, "done". Under [Issues](https://github.com/frksteenhoff/ClimApp/issues), you can find the current status on impediments, if any.
+
 #### Technical
 * [Social Logins](https://auth0.com/blog/how-to-authenticate-on-android-using-social-logins/)
 * [Android Developer Documentation](https://developer.android.com/index.html)
