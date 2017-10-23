@@ -2,6 +2,11 @@
 * A first draft on the layout/desgin of the app
   * Screen shots will be added shortly
 * Basic user setup step (getting the required user information)
+  * Age (input)
+  * Gender (input)
+  * BMI (calculated field)
+  * Height (input)
+  * More fields will be added to the bet-version of the app for user-testing
 * Login with social media (Single-sign-on, OAuth2 and social logins)
   * Gmail 
   * Facebook
