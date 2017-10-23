@@ -1,8 +1,12 @@
 ## Requirements
 * A first draft on the layout/desgin of the app
+  * Screen shots will be added shortly
 * Basic user setup step (getting the required user information)
 * Login with social media (Single-sign-on, OAuth2 and social logins)
-* Connecting the app to climate information on Deutsche Wetterdienst (possibly through API)
+  * Gmail 
+  * Facebook
+* Connecting the app to climate information
+  * Deutsche Wetterdienst (possibly through API)
 
 To start out, the app will be developed in Java. As we get to the final version, the app should be available for both Android and iOS devices. In order to make it easy to work with both platforms, Kotlin will be used as the bridge for conversion.
 
