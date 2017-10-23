@@ -12,6 +12,7 @@ To start out, the app will be developed in Java. As we get to the final version,
 * [Android Developer Documentation](https://developer.android.com/index.html)
 * [Kotlin for Android Development](https://kotlinlang.org/docs/reference/android-overview.html)
 * [Kotlin tutorial](https://try.kotlinlang.org/#/Examples/Hello,%20world!/Simplest%20version/Simplest%20version.kt)
+* Book on APIs (only licensed to Henriette)
 
 #### Design/Inspiration
 * [Google's Material Icons](https://material.io/icons/)
