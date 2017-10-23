@@ -1,6 +1,6 @@
 *Translating climate service into personalized adaptation strategies to cope with thermal climate stress*
 
-These pages documents the "ClimApp" app created for the ERA4CS climate project. Until a prototype of the app has been made this wiki will be empty.
+These pages documents the "ClimApp" app created for the ERA4CS climate project. Until a prototype of the app has been developed, this wiki will be empty.
 
 ![logo](https://github.com/frksteenhoff/ClimApp/blob/master/era4cs.png)
 
@@ -11,3 +11,6 @@ Thermal climate stress affects health and productivity for millions of European 
 The ClimApp will provide timely relevant guidelines for individuals and public and private sector agencies to take actions to improve thermal resilience when adverse environmental conditions are expected. The effectiveness of the ClimApp will be assessed qualitatively and quantitatively both at individual user level and on European societal scale with involvement of large public and private stakeholders. Feedback will be utilized to improve the personalized climate service to maximize the impact and strengthen the integration of expertise from climatology and human physiology to optimize adaptation strategies for climate challenges.
 
 Find more information on [the official website](http://www.jpi-climate.eu/nl/25223441-ClimApp.html)
+
+### This repository
+This repository will include code and documentation of the app which is to be developed in the project based on the research made by the different partners involved in the ClimApp project. 
