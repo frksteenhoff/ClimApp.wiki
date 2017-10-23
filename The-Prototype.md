@@ -20,6 +20,7 @@ The current status on the project is logged in [Projects](https://github.com/frk
 
 #### Technical
 * [Social Logins](https://auth0.com/blog/how-to-authenticate-on-android-using-social-logins/)
+* [The definitive guide to Single Sign On (SSO)](https://cdn2.auth0.com/blog/definitive-guide-to-single-sign-on.pdf)
 * [Android Developer Documentation](https://developer.android.com/index.html)
 * [Kotlin for Android Development](https://kotlinlang.org/docs/reference/android-overview.html)
 * [Kotlin tutorial](https://try.kotlinlang.org/#/Examples/Hello,%20world!/Simplest%20version/Simplest%20version.kt)
