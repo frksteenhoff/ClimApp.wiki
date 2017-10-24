@@ -30,7 +30,6 @@ The current status on the project is logged in [Projects](https://github.com/frk
 
 
 
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/android.svg"     alt="android" width="40"  height="60">
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/kotlin-2.svg"    alt="kotlin"  width="120" height="60">
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/GitHub-Mark.png" alt="github"  width="60"  height="60">
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/auto0.png"       alt="Auth0"   width="140"  height="50">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/android.svg"     alt="android" width="40"  height="60">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/kotlin-2.svg"    alt="kotlin"  width="120" height="60">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/GitHub-Mark.png" alt="github"  width="60"  height="60">
