@@ -8,7 +8,7 @@
   * Height (input)
   * More fields will be added to the beta-version of the app for user-testing
 * Login with social media (Single-sign-on, OAuth2 and social logins)
-  * Gmail 
+  * [Google](https://developers.google.com/identity/sign-in/android/start) 
   * Facebook
 * Connecting the app to climate information
   * [Deutsche Wetterdienst Open Data](https://www.dwd.de/EN/ourservices/opendata/opendata.html) 
