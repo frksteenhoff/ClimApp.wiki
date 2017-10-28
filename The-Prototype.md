@@ -23,6 +23,7 @@ The current status on the project is logged in [Projects](https://github.com/frk
 
 #### Technical
 * An introduction to [Android Studio](https://developer.android.com/studio/intro/index.html)
+* [Preference settings in you app](https://www.101apps.co.za/index.php/articles/preference-settings.html)
 * [Social Logins](https://auth0.com/blog/how-to-authenticate-on-android-using-social-logins/)
 * [Android Developer Documentation](https://developer.android.com/index.html)
 * [Kotlin for Android Development](https://kotlinlang.org/docs/reference/android-overview.html)
