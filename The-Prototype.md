@@ -10,6 +10,7 @@
 * Login with social media (Single-sign-on, OAuth2 and social logins)
   * [Google](https://developers.google.com/identity/sign-in/android/start) 
   * Facebook
+  * [Single sign-on](https://github.com/auth0-blog/blog-android-social-login-sample)
 * Connecting the app to climate information
   * [Deutsche Wetterdienst Open Data](https://www.dwd.de/EN/ourservices/opendata/opendata.html) 
   * [Open Weather Map](http://www.openweathermap.org/)
