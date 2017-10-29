@@ -48,6 +48,6 @@ One of my focus areas right now is the dashboard, where the most important infor
 
 The layout is definitely open for discussion, please write me if you have some good ideas or improvements.
 
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/login.PNG" alt="Login" width="260">
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/settings.PNG" alt="Settings" width="260">
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/navigation.PNG" alt="Navigation" width="260">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/login.PNG" alt="Login" width="220">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/settings.PNG" alt="Settings" width="220">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/navigation.PNG" alt="Navigation" width="220">
