@@ -5,7 +5,8 @@
   * Age/date of birth (input)
   * Gender (input)
   * BMI (calculated field)
-  * Height (input)
+  * Height (input, in meter)
+  * Weight (input, in kg)
   * More fields will be added to the beta-version of the app for user-testing
 * Login with social media (Single-sign-on, OAuth2 and social logins)
   * [Google](https://developers.google.com/identity/sign-in/android/start) 
