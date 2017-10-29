@@ -29,6 +29,8 @@ The current status on the project is logged in [Projects](https://github.com/frk
 * [Kotlin for Android Development](https://kotlinlang.org/docs/reference/android-overview.html)
 * [Kotlin tutorial](https://try.kotlinlang.org/#/Examples/Hello,%20world!/Simplest%20version/Simplest%20version.kt)
 * Book on APIs (only licensed to Henriette)
+* [Fetching URL content in Java](https://docs.oracle.com/javase/tutorial/networking/urls/readingURL.html)
+* [Open Weather Data API](https://openweathermap.org/api)
 
 #### Design/Inspiration
 * [Google's Material Icons](https://material.io/icons/)
