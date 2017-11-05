@@ -45,7 +45,9 @@ The current status on the project is logged in [Projects](https://github.com/frk
 
 ### Screen shots of some of the screen in the app.
 #### Status
-I am still working on getting connected to the right weather data and storing them. I have created login for different social media accounts and the layout for the user to input his/her own characteristics such as age, gender, weight, fitness level etc. These will get icons to match their description and each of the settings will be clickable such that the user can set the different values. Some of them will have a default value (at least in the different models, if nothing is set).
+I have now implemented the connection and retrieval of weather data from Open Weather Map. The app is using dummy coordinates (hard coded values) until the coordinates of the phones is implemented. 
+
+I have created login for different social media accounts and the layout for the user to input his/her own characteristics such as age, gender, weight, fitness level etc. These will get icons to match their description and each of the settings will be clickable such that the user can set the different values. Some of them will have a default value (at least in the different models, if nothing is set).
 
 One of my focus areas right now is the dashboard, where the most important information for the user will be displayed.
 
