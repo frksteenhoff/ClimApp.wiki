@@ -15,6 +15,7 @@
 * Connecting the app to climate information
   * [Deutsche Wetterdienst Open Data](https://www.dwd.de/EN/ourservices/opendata/opendata.html) 
   * [Open Weather Map](http://www.openweathermap.org/)
+  * [Asynchronous tasks in Android](http://abhiandroid.com/programming/asynctask)
 * User-specific model calculations based on user input
 
 To start out, the app will be developed in Java. As we get to the final version, the app should be available for both Android and iOS devices. In order to make it easy to work with both platforms, the recommended Kotlin, will be used as the bridge for conversion between Android and iOS.
