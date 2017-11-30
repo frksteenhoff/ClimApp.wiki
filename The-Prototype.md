@@ -34,6 +34,7 @@ The current status on the project is logged in [Projects](https://github.com/frk
 * [Fetching URL content in Java](https://docs.oracle.com/javase/tutorial/networking/urls/readingURL.html)
 * [Open Weather Data API](https://openweathermap.org/api)
 * [App Prototyping](https://www.invisionapp.com/)
+  * [Public share link](https://invis.io/W3EQCCGSN) - FOR YOU
 
 #### Design/Inspiration
 * [Google's Material Icons](https://material.io/icons/)
