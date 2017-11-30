@@ -44,12 +44,10 @@ The current status on the project is logged in [Projects](https://github.com/frk
 <img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/kotlin-2.svg"    alt="kotlin"  width="120" height="60">
 <img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/GitHub-Mark.png" alt="github"  width="60"  height="60">
 
+## Status
+<img src=https://github.com/frksteenhoff/ClimApp/blob/master/Conceptual%20drawings/Conceptual%20drawing%20-%20fragments.png alt="github"  width="800"  height="700">
 
-### Screen shots of some of the screen in the app.
-
-#### Status
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/Conceptual Drawings/Conceptual drawing - fragments.png" alt="github"  width="60"  height="60">
-
+#### Short description of work 
 I have now implemented the connection and retrieval of weather data from Open Weather Map. The app is using dummy coordinates (hard coded values) until the coordinates of the phones is implemented. 
 
 I have created login for different social media accounts and the layout for the user to input his/her own characteristics such as age, gender, weight, fitness level etc. These will get icons to match their description and each of the settings will be clickable such that the user can set the different values. Some of them will have a default value (at least in the different models, if nothing is set).
@@ -57,6 +55,8 @@ I have created login for different social media accounts and the layout for the 
 One of my focus areas right now is the dashboard, where the most important information for the user will be displayed.
 
 The layout is definitely open for discussion, please write me if you have some good ideas or improvements.
+
+#### Screen shots of some of the screens in the app.
 
 <img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/login.PNG" alt="Login" width="220">
 <img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/settings.PNG" alt="Settings" width="220">
