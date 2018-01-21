@@ -59,7 +59,8 @@ One of my focus areas right now is the dashboard, where the most important infor
 The layout is definitely open for discussion, please write me if you have some good ideas or improvements.
 
 #### Screen shots of some of the screens in the app.
-
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/login.PNG" alt="Login" width="220">
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/settings.PNG" alt="Settings" width="220">
-<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/navigation.PNG" alt="Navigation" width="220">
+Get a more thorough description in the InVision app preview [https://invis.io/W3EQCCGSN](ClimApp project in Invision)
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/screenshot_1516567726.png" alt="Splash Screen" width="220">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/screenshot_1516571426.png" alt="Settings_gender" width="220">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/screenshot_1516571452.png" alt="Settings_start" width="220">
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/screenshot_1516572431.png" alt="Navigation" width="220"><img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/screenshot_1516573934.png" alt="Navigation" width="220">
