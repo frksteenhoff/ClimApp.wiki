@@ -24,5 +24,6 @@ To see the value set for each of the preferences and to get a description of the
 | [`WBGT_solar`](https://github.com/frksteenhoff/ClimApp/wiki/WBGT_solar) | Wet Bulb Globe Temperature with solar irradiation | float |          |
 | [`onboarding_complete`](https://github.com/frksteenhoff/ClimApp/wiki/onboarding_complete)       | Onboarding completed mark | boolean |          |
 
-
+----
+### [Preference template](https://github.com/frksteenhoff/ClimApp/wiki/preference_template) 
 
