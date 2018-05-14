@@ -12,9 +12,9 @@
   * [Google](https://developers.google.com/identity/sign-in/android/start) 
   * Facebook
   * [Single sign-on](https://github.com/auth0-blog/blog-android-social-login-sample)
-* Connecting the app to climate information
+* Connecting the app to climate information services 
   * [Deutsche Wetterdienst Open Data](https://www.dwd.de/EN/ourservices/opendata/opendata.html) 
-  * [Open Weather Map](http://www.openweathermap.org/)
+  * [Open Weather Map](http://www.openweathermap.org/) (Chosen for the prototype)
   * [Asynchronous tasks in Android](http://abhiandroid.com/programming/asynctask)
 * User-specific model calculations based on user input
 
