@@ -1,3 +1,7 @@
+**This is the basic template used to create all preference documentation. Copy everything below and paste it into new page.**
+
+----
+
 | Physical name                                                | Logical name | Format       | Comment   |
 | -------------------------------------------------------------|:-------------|:-------------|:----------|
 |                                                              |              |              |           |
