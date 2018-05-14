@@ -25,5 +25,5 @@ To see the value set for each of the preferences and to get a description of the
 | [`onboarding_complete`](https://github.com/frksteenhoff/ClimApp/wiki/onboarding-complete)       | Onboarding completed mark | boolean |          |
 
 ----
-### [Preference template](https://github.com/frksteenhoff/ClimApp/wiki/preference_template) 
+### [Preference template](https://github.com/frksteenhoff/ClimApp/wiki/preference-template) 
 
