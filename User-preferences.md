@@ -14,15 +14,15 @@ To see the value set for each of the preferences and to get a description of the
 | [`Age_onboarding`](https://github.com/frksteenhoff/ClimApp/wiki/Age_onboarding)    | User age input at onboarding                         | string | <DMMYYYY> |    
 | [`gender`](https://github.com/frksteenhoff/ClimApp/wiki/Gender) | User gender      | int          |           |
 | [`Acclimatization`](https://github.com/frksteenhoff/ClimApp/wiki/Acclimatization)  | Acclimatization  | int   |        |
-| [`activity_level`](https://github.com/frksteenhoff/ClimApp/wiki/Activity_level)    | Activity level | string  |        |
+| [`activity_level`](https://github.com/frksteenhoff/ClimApp/wiki/Activity level)    | Activity level | string  |        |
 | [`Height`](https://github.com/frksteenhoff/ClimApp/wiki/Height) | Height in `Unit` | int          |           |
-| [`Height_value`](https://github.com/frksteenhoff/ClimApp/wiki/Height_value) | int  | float        | Used to.. |    
+| [`Height_value`](https://github.com/frksteenhoff/ClimApp/wiki/Height value) | int  | float        | Used to.. |    
 | [`Weight`](https://github.com/frksteenhoff/ClimApp/wiki/Weight) | Weight in `Unit` | missing      |           |
 | [`Notification`](https://github.com/frksteenhoff/ClimApp/wiki/Notification) | Notification preferences | int  | Under development |
-| [`Notification_sent`](https://github.com/frksteenhoff/ClimApp/wiki/Notification_sent) | Has notification been sent                           | boolean | Temporary|
+| [`Notification_sent`](https://github.com/frksteenhoff/ClimApp/wiki/Notification sent) | Has notification been sent                           | boolean | Temporary|
 | [`WBGT`](https://github.com/frksteenhoff/ClimApp/wiki/WBGT) | Wet Bulb Globe Temperature without solar irradiation | float  |          |
 | [`WBGT_solar`](https://github.com/frksteenhoff/ClimApp/wiki/WBGT_solar) | Wet Bulb Globe Temperature with solar irradiation | float |          |
-| [`onboarding_complete`](https://github.com/frksteenhoff/ClimApp/wiki/onboarding_complete)       | Onboarding completed mark | boolean |          |
+| [`onboarding_complete`](https://github.com/frksteenhoff/ClimApp/wiki/onboarding complete)       | Onboarding completed mark | boolean |          |
 
 ----
 ### [Preference template](https://github.com/frksteenhoff/ClimApp/wiki/preference_template) 
