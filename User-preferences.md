@@ -1,5 +1,4 @@
-# User preference values
-This page will document all the different user preferences within the app.
+This page documents all the different user preferences within the app.
 
 This has been done in order to create a better overview of what information that is stored based on user input and in what format. 
 
