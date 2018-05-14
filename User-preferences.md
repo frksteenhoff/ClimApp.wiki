@@ -1,0 +1,29 @@
+# User preference values
+This page will document all the different user preferences within the app.
+
+This has been done in order to create a better overview of what information that is stored based on user input and in what format. 
+
+All user information will be saved locally on the user's phone in the prototype. Using this information elsewhere is not part of the initial work. All preferences are stored in `Shared Preferences` under the name `ClimApp`. All content is private to the app.
+
+To see the value set for each of the preferences and to get a description of the related content, click the name of the desired preference.
+
+## Preference overview
+| Physical name                                                | Logical name | Format       | Comment   |
+| -------------------------------------------------------------|:-------------|:-------------|:----------|
+| [`Unit`](https://github.com/frksteenhoff/ClimApp/wiki/Unit)  | Measuring unit      | int          |           |
+| [`Age`](https://github.com/frksteenhoff/ClimApp/wiki/Age)    | User age            | int          |           |
+| [`Age_onboarding`](https://github.com/frksteenhoff/ClimApp/wiki/Age_onboarding)    | User age input at onboarding                         | string | <DMMYYYY> |    
+| [`gender`](https://github.com/frksteenhoff/ClimApp/wiki/Gender) | User gender      | int          |           |
+| [`Acclimatization`](https://github.com/frksteenhoff/ClimApp/wiki/Acclimatization)  | Acclimatization  | int   |        |
+| [`activity_level`](https://github.com/frksteenhoff/ClimApp/wiki/Activity_level)    | Activity level | string  |        |
+| [`Height`](https://github.com/frksteenhoff/ClimApp/wiki/Height) | Height in `Unit` | int          |           |
+| [`Height_value`](https://github.com/frksteenhoff/ClimApp/wiki/Height_value) | int  | float        | Used to.. |    
+| [`Weight`](https://github.com/frksteenhoff/ClimApp/wiki/Weight) | Weight in `Unit` | missing      |           |
+| [`Notification`](https://github.com/frksteenhoff/ClimApp/wiki/Notification) | Notification preferences | int  | Under development |
+| [`Notification_sent`](https://github.com/frksteenhoff/ClimApp/wiki/Notification_sent) | Has notification been sent                           | boolean | Temporary|
+| [`WBGT`](https://github.com/frksteenhoff/ClimApp/wiki/WBGT) | Wet Bulb Globe Temperature without solar irradiation | float  |          |
+| [`WBGT_solar`](https://github.com/frksteenhoff/ClimApp/wiki/WBGT_solar) | Wet Bulb Globe Temperature with solar irradiation | float |          |
+| [`onboarding_complete`](https://github.com/frksteenhoff/ClimApp/wiki/onboarding_complete)       | Onboarding completed mark | boolean |          |
+
+
+
