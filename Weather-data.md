@@ -27,7 +27,7 @@ At the moment, the following weather ID's have been chosen as indicators of rain
 * 200, 201, 202, 230, 231, 232
 * 3xx
 * 5xx
-* 615 616
+* 615, 616
 
 *For the full overview, follow the link to the documentation of all Open Weather Map weather conditions below.*
 
