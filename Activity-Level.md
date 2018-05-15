@@ -28,3 +28,7 @@ In the app, the physical names are given as strings rather than integer values, 
 | `medium`      | 2     |         |
 | `high`        | 3     |         |
 | `very_high`   | 4     |         |
+
+## Where in the code?
+* DashboardFragment.java [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/dashboard/DashboardFragment.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/dashboard/DashboardFragment.java)
+* RecommendedAlertLimit.java (not directly used, taking activity level as parameter) [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/wbgt/RecommendedAlertLimit.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/wbgt/RecommendedAlertLimit.java)
