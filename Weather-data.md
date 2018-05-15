@@ -78,7 +78,7 @@ Links to online documentation from Open Weather Map and description of the data 
 In the app, the data is currently visualized as below:
 <img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/alert_green_circle.jpg" width="400"/>
 
-*Above the location, description of weather, pressure, humidity, wind speed and a visualization of the weather is shown. All of this information, including the image, is extracted from Open Weather Map's JSON response object from using their API.*
+*Above the location, description of weather, humidity, wind speed, cloudiness and a visualization of the weather is shown. All of this information, including the image, is extracted from Open Weather Map's JSON response object from using their API.*
 
 ## Where in the code?
 * DashboardFragment.java [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/dashboard/DashboardFragment.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/dashboard/DashboardFragment.java#L679)
