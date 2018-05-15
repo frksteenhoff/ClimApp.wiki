@@ -4,7 +4,7 @@ These pages documents the "ClimApp" app created for the ERA4CS climate project. 
 This repository will include code and documentation of the app which is to be developed in the project based on the research made by the different partners involved in the ClimApp project. 
 
 
-<div align="center"><img src="https://github.com/frksteenhoff/ClimApp/blob/master/era4cs.png" /></div>
+<div align="center"><img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/era4cs.png" /></div>
 
 ### What is ClimApp?
 
