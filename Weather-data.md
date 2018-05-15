@@ -1,7 +1,11 @@
 Open weather data provides data on both current weather and forecasts based on location.
 This data is needed for calculations regarding solar irradiation and WBGT. 
 
-This information can be fetched from [Open Weather Map](https://openweathermap.org/) through their API providing only the user's location. The received data is formatted as a JSON object from which it is possible to extract the needed information as described in the documentation section below, where it is also possible to see examples of the received data type.
+This information can be fetched from [Open Weather Map](https://openweathermap.org/) through their API providing only the user's location like the following example: 
+```
+http://api.openweathermap.org/data/2.5/weather?lat=<userLatitude>&lon=<userLongitude>s&appid=<developerAppID>
+```
+The data received  in response is formatted as a JSON object from which it is possible to extract the needed information as described in the documentation section below, where it is also possible to see examples of the received data type.
 
 The different parameters needed, and fetched from OWM, is listed below and will be discussed in more detail separately:
 
@@ -69,6 +73,12 @@ Links to online documentation from Open Weather Map and description of the data 
 ![Sample output on current weather](https://github.com/frksteenhoff/ClimApp/blob/master/OpenWeatherData/sample_output.PNG)
 ### 5-day 3 hour forecast
 ![Sample output on 5 day forecast](https://github.com/frksteenhoff/ClimApp/blob/master/OpenWeatherData/sample_output_forecast5.PNG)
+
+## How does it look?
+In the app, the data is currently visualized as below:
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/alert_green_circle.jpg" width="400"/>
+
+*Above the location, description of weather, pressure, humidity, wind speed and a visualization of the weather is shown. All of this information, including the image, is extracted from Open Weather Map's JSON response object from using their API.*
 
 ## Where in the code?
 * DashboardFragment.java [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/dashboard/DashboardFragment.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/dashboard/DashboardFragment.java#L679)
