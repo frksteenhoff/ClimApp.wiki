@@ -11,7 +11,7 @@
   * [[Age]]
   * [[Age onboarding]]
   * [[Gender]]
-  * [[Height]]
+  * [[Height value]]
   * [[Unit]]
   * [[Weight]]
   * [[Wet Bulb Globe Temperature (WBGT)]]
