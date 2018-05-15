@@ -27,13 +27,6 @@ In order to determine which color group the user is within, assuming that we hav
 * yellow from 80-100 
 * red from 100 to 120% 
 * the highest dark red when above 120%
-
-Right now, the app is working with the following logic
-```
-    Green  if WBGT <= 20 C
-    Orange if 20  C < WBGT < 25 C and
-    Red    if WBGT > 25 C
-```
  
 ## Value Set 
 
@@ -41,8 +34,8 @@ Right now, the app is working with the following logic
 | -------|:------------|:----------|
 | WBGT <= 0.8 * RAL                   | Green       |  |        
 | WBGT > 0.8 * RAL and WBGT <= RAL    | Orange      |  |        
-| WBGT > RAL and <= RAL * 1.2         | Red         |  |        
-| WBGT > RAL * 1.2                    | Dark Red    | Not implemented yet |        
+| WBGT > RAL and WBGT <= RAL * 1.2    | Red         |  |        
+| WBGT > RAL * 1.2                    | Dark Red    |  |        
 
 ### How does it look?
 <img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/alert_green.jpg" alt="drawing" width="200"/>
