@@ -1,6 +1,6 @@
 | Physical name                                                | Logical name | Type         | Comment   |
 | -------------------------------------------------------------|:-------------|:-------------|:----------|
-| activity_level                                               | Activity level    | string             |           |
+| activity_level                                             | Activity level | string       |           |
 
 ## Description
 Your activity level describes how active you are during your working day. This is measured on a 5 point scale
@@ -19,8 +19,11 @@ All of the above are based on the more detailed value set shown in table E1, Cla
 The default value is class 2, light manual work       
 
 ### Correspondence with app values
+In the app, the physical names are given as strings rather than integer values, how to convert from one to the other is shown below.
 |Physical name| Class| Comment |
 |-------------|------|---------|
 | `very_low`  | 0    |         |
-| `very_low`  | 0    |         |
-| `very_low`  | 0    |         |
+| `low`       | 1    |         |
+| `medium`    | 2    |         |
+| `high`      | 3    |         |
+| `very_high` | 4    |         |
