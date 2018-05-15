@@ -1,5 +1,5 @@
 Open weather data provides data on both current weather and forecasts based on location.
-This data is needed for calculations regarding solar irradiation and WBGT. 
+This data is needed for calculations regarding solar irradiation and [[Wet Bulb Globe Temperature (WBGT)]]. 
 
 This information can be fetched from [Open Weather Map](https://openweathermap.org/) through their API providing only the user's location like the following example: 
 ```
