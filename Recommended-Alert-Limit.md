@@ -44,6 +44,13 @@ Right now, the app is working with the following logic
 | WBGT > RAL and <= RAL * 1.2         | Red         |  |        
 | WBGT > RAL * 1.2                    | Dark Red    | Not implemented yet |        
 
+### How does it look?
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/alert_green.jpg" alt="drawing" width="200"/>
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/alert_orange.jpg" alt="drawing" width="200"/>
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/alert_red.jpg" alt="drawing" width="200"/>
+
+*This screenshots are added to show the results as proof-of-concept this is not the final solution.*
+
 ## Where in the code?
 * RecommendedAlertLimit.java [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/wbgt/RecommendedAlertLimit.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/wbgt/RecommendedAlertLimit.java)
 * DashboardFragment.java [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/dashboard/DashboardFragment.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/dashboard/DashboardFragment.java)
