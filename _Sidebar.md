@@ -4,6 +4,7 @@
 
 # Documentation
 * [[Recommended Alert Limit]]
+* [[Weather data]]
 * [[Shared preferences]]
   * **User information**
     * [[Acclimatization]]
