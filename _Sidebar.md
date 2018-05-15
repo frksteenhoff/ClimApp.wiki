@@ -4,7 +4,8 @@
 
 # Documentation
 * [[Recommended Alert Limit]]
-* [[User preferences]]
+* [[Shared preferences]]
+* **User information**
   * [[Acclimatization]]
   * [[Activity level]]
   * [[Age]]
@@ -15,7 +16,7 @@
   * [[Unit]]
   * [[Weight]]
   * [[Wet Bulb Globe Temperature (WBGT)]]
-* Technical guards
+* **Technical guards**
   * [[Notification]]
   * [[Notification sent]]
   * [[Onboarding complete]]
