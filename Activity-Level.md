@@ -20,10 +20,11 @@ The default value is class 2, light manual work
 
 ### Correspondence with app values
 In the app, the physical names are given as strings rather than integer values, how to convert from one to the other is shown below.
-|Physical name| Class| Comment |
-|-------------|------|---------|
-| `very_low`  | 0    |         |
-| `low`       | 1    |         |
-| `medium`    | 2    |         |
-| `high`      | 3    |         |
-| `very_high` | 4    |         |
+
+| Physical name | Class | Comment |
+| ------------- |:------|:--------|
+| `very_low`    | 0     |         |
+| `low`         | 1     |         |
+| `medium`      | 2     |         |
+| `high`        | 3     |         |
+| `very_high`   | 4     |         |
