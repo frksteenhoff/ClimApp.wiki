@@ -18,7 +18,7 @@ To see the value set for each of the preferences and to get a description of the
 | [`Height_value`](https://github.com/frksteenhoff/ClimApp/wiki/Height-value) | Height in `Unit` | int       |           |
 | [`Weight`](https://github.com/frksteenhoff/ClimApp/wiki/Weight) | Weight in `Unit` | missing      |           |
 | [`Notification`](https://github.com/frksteenhoff/ClimApp/wiki/Notification) | Notification preferences | int  | Under development |
-| [`Notification_sent`](https://github.com/frksteenhoff/ClimApp/wiki/Notification-sent) | Has notification been sent                           | boolean | Temporary|
+| [`Notification_sent`](https://github.com/frksteenhoff/ClimApp/wiki/Notification-sent) | Has notification been sent                           | boolean | Under development |
 | [`WBGT`](https://github.com/frksteenhoff/ClimApp/wiki/WBGT) | Wet Bulb Globe Temperature without solar irradiation | float  |          |
 | [`WBGT_solar`](https://github.com/frksteenhoff/ClimApp/wiki/WBGT_solar) | Wet Bulb Globe Temperature with solar irradiation | float |          |
 | [`onboarding_complete`](https://github.com/frksteenhoff/ClimApp/wiki/onboarding-complete)       | Onboarding completed mark | boolean |          |
