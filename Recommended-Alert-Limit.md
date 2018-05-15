@@ -22,21 +22,27 @@ If the user's work lies within the metabolic rate class 2, he has the metabolic 
 
 25C is then the RAL score. 
 
-In order to determine which color group the user is within, assuming that we have the WBGT score for the user at the current time, the following logic is used:
+In order to determine which color group the user is within, assuming that we have the WBGT score for the user at the current time, the following logic is used. 
+* green zone then when the individual is below 80% of the RAL 
+* yellow from 80-100 
+* red from 100 to 120% 
+* the highest dark red when above 120%
 
+Right now, the app is working with the following logic
 ```
     Green  if WBGT <= 20 C
-    Yellow if 20  C < WBGT < 25 C and
+    Orange if 20  C < WBGT < 25 C and
     Red    if WBGT > 25 C
 ```
  
 ## Value Set 
 
-| Value  | Description | Comment   |
+| Value  | Result | Comment   |
 | -------|:------------|:----------|
-|        |             | *default* |        
-|        |             |           |        
-|        |             |           |        
+| WBGT <= 0.8 * RAL                   | Green       |  |        
+| WBGT > 0.8 * RAL and WBGT <= RAL    | Orange      |  |        
+| WBGT > RAL and <= RAL * 1.2         | Red         |  |        
+| WBGT > RAL * 1.2                    | Dark Red    | Not implemented yet |        
 
 ## Where in the code?
 * RecommendedAlertLimit.java [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/wbgt/RecommendedAlertLimit.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/wbgt/RecommendedAlertLimit.java)
