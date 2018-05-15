@@ -4,7 +4,6 @@
 
 # Documentation
 * [[Recommended Alert Limit]]
-* [[Wet Bulb Globe Temperature (WBGT)]]
 * [[User preferences]]
   * [[Acclimatization]]
   * [[Activity level]]
@@ -17,8 +16,7 @@
   * [[Weight]]
   * [[Notification]]
   * [[Notification sent]]
-  * [[Wet Bulb Globe Temperature (WBGT solar)]]
-  * [[Wet Bulb Globe Temperature (WBGT no solar)]]
+  * [[Wet Bulb Globe Temperature (WBGT)]]
   * [[Onboarding complete]]
 
 # Other
