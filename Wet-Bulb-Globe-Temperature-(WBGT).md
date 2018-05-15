@@ -1,6 +1,6 @@
 | Physical name                                                | Logical name | Type       | Comment   |
 | -------------------------------------------------------------|:-------------|:-------------|:----------|
-| WBGT                                                         | Wet bulb globe temperature  | float |           |
+| WBGT                                                         | Wet bulb globe temperature  | float | At the moment using wbgt without solar          |
 
 ## Description
 As provided on [Wikipedia](https://en.wikipedia.org/wiki/Wet-bulb_globe_temperature)
