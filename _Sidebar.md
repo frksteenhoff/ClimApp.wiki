@@ -2,7 +2,7 @@
 * [[Home]]
 * [[The Prototype]]
 
-# Documentation overview
+# Documentation
 * [[Recommended Alert Limit]]
 * [[Wet Bulb Globe Temperature (WBGT)]]
 * [[User preferences]]
