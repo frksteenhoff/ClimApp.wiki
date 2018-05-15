@@ -1,9 +1,23 @@
-Open weather data provides data on both current weather and forecast based on location.
-This is used in the app for 
-* WBGT calculations 
-* Solar Irradiation
+Open weather data provides data on both current weather and forecasts based on location.
+This data is needed for calculations regarding solar irradiation and WBGT. 
 
-Regarding solar irradiation it is needed to know whether it is raining or not. The documentation on weather conditions provides a full overview on weather conditions specifying whether it is raining, which can be inferred using the `weather ID`.
+This information can be fetched from [Open Weather Map](https://openweathermap.org/) through their API providing only the user's location. The received data is formatted as a JSON object from which it is possible to extract the needed information as described in the documentation section below, where it is also possible to see examples of the received data type.
+
+The different parameters needed, and fetched from OWM, is listed below and will be discussed in more detail separately:
+
+* **Solar Irradiation**
+  * fog
+  * rain
+  * cloud fraction
+  * cloud type
+* **WBGT calculations** (based on results from solar irradiation calculations)
+  * pressure
+  * humidity
+  * wind speed
+
+## Solar irradiation
+### Rain
+When calculating solar irradiation it is needed to know whether it is raining. The documentation on [weather conditions](https://openweathermap.org/weather-conditions) provides a full overview of the different weather conditions available specifying whether it is raining. These can all be inferred using the `weather ID`, `weather.id`.
 
 At the moment, the following weather ID's have been chosen as indicators of rain:
 * 200, 201, 202, 230, 231, 232
@@ -11,8 +25,38 @@ At the moment, the following weather ID's have been chosen as indicators of rain
 * 5xx
 * 615 616
 
-For the full overview, follow the link to the documentation of all Open Weather Map weather conditions below.
+*For the full overview, follow the link to the documentation of all Open Weather Map weather conditions below.*
 
+### Fog
+Using the same `weater.id` as above, one can infer whether it is foggy. At the moment, the following weather ID's have been chosen as indicators of fog:
+* 701 (mist), 714 (fog)
+
+### Cloud fraction
+The amount of clouds is given as a percentage and given as a part of the received JSON object under the tag ``clouds.all``.
+
+On a clear day, the cloudiness would be 0 whereas a fully cloud-covered sky is 100.
+
+### Cloud type (*not implemented yet*)
+An indicator for the type of cloud, which gives an idea of which atmospheric layer the clouds are a a part of.
+
+## WBGT
+### Wind speed
+Tag: `wind.speed`
+
+Wind speed given in SI-unit `m/s`
+
+### Pressure
+Tag: `main.pressure`
+
+The atmospheric pressure given in SI-units `ATM`.
+ 
+### Humidity
+Tag: `main.humidity`
+
+Relative humidity as a percentage.
+
+## Documentation
+Links to online documentation from Open Weather Map and description of the data fetched from the OWM API.
 
 | Webpage title and link    | Description | Comment |
 | ------------------------- |:------------|:--------|
@@ -25,3 +69,9 @@ For the full overview, follow the link to the documentation of all Open Weather 
 ![Sample output on current weather](https://github.com/frksteenhoff/ClimApp/blob/master/OpenWeatherData/sample_output.PNG)
 ### 5-day 3 hour forecast
 ![Sample output on 5 day forecast](https://github.com/frksteenhoff/ClimApp/blob/master/OpenWeatherData/sample_output_forecast5.PNG)
+
+## Where in the code?
+* DashboardFragment.java [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/dashboard/DashboardFragment.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/dashboard/DashboardFragment.java#L679)
+* SolarRad.java (parameters for object only) [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/wbgt/SolarRad.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/wbgt/SolarRad.java)
+* WBGT.java (parameters for object 
+only) [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/wbgt/WBGT.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/wbgt/WBGT.java)
