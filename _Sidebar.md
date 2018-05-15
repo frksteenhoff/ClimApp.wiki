@@ -15,7 +15,7 @@
     * [[Unit]]
     * [[Weight]]
     * [[Wet Bulb Globe Temperature (WBGT)]]
-  * **Technical guards**
+  * **Flow controls**
     * [[Notification]]
     * [[Notification sent]]
     * [[Onboarding complete]]
