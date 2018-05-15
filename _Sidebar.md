@@ -14,9 +14,10 @@
   * [[Height value]]
   * [[Unit]]
   * [[Weight]]
+  * [[Wet Bulb Globe Temperature (WBGT)]]
+* Technical guards
   * [[Notification]]
   * [[Notification sent]]
-  * [[Wet Bulb Globe Temperature (WBGT)]]
   * [[Onboarding complete]]
 
 # Other
