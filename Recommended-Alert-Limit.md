@@ -6,7 +6,7 @@ This is calculated based on the RAL score which is given by the following equati
 ```
 RAL = 59.9 - 14.1 * log10(M)
 ```
-Here, M is the Metabolic rate (W in the table below). *The WBGT reference limits for acclimatization from table A.1 is not used when doing these calculations.*
+Here, M is the Metabolic rate (W in table A.1). *The WBGT reference limits for acclimatization from table A.1 is not used in these calculations.*
 ![WBGT reference limit table](https://github.com/frksteenhoff/ClimApp/blob/master/img/wbgtreference_metrate.jpg)
 
 Each metabolic rate class has a corresponding metabolic rate value which is used in order to calculate the RAL score. 
