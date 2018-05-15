@@ -1,8 +1,4 @@
-This page documents all the different shared user preferences within the app, read more from the documentation [here](https://developer.android.com/reference/android/content/SharedPreferences). The preferences lets the app store user information locally on the user's phone without having to share the information with anyone else. 
-
-The overview was made in order to create a better overview of what information that is stored based on user input and in what format. 
-
-All user information will be saved locally on the user's phone in the prototype. Using this information elsewhere is not part of the initial work. All preferences are stored in `Shared Preferences` under the name `ClimApp`. All content is private to the app.
+This page documents all the different shared user preferences within the app, read more from the documentation [here](https://developer.android.com/reference/android/content/SharedPreferences). This overview was made in order to create a better overview of what information that is stored based on user input and in what format. The preferences lets the app store user information locally on the user's phone without having to share the information with anyone else. Using this information elsewhere is not part of the initial work. All preferences are stored in `Shared Preferences` under the name `ClimApp`. All content is private to the app.
 
 To see the value set for each of the preferences and to get a description of the related content, click the name of the desired preference.
 
