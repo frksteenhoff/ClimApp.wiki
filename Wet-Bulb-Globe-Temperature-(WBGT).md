@@ -4,7 +4,7 @@
 
 ## Description
 As provided on [Wikipedia](https://en.wikipedia.org/wiki/Wet-bulb_globe_temperature)
-> The wet-bulb globe temperature (WBGT) is a type of apparent temperature used to estimate the effect of temperature, humidity, wind speed (wind chill), and visible and infrared radiation (usually sunlight) on humans. It is used by industrial hygienists, athletes, and the military to determine appropriate exposure levels to high temperatures. It is derived from the following formula:
+> The wet-bulb globe temperature (WBGT) is a type of apparent temperature used to estimate the effect of temperature, humidity, wind speed (wind chill), and visible and infrared radiation (usually sunlight) on humans. It is used to determine appropriate exposure levels to high temperatures. It is derived from the following formula:
 
 ``` WBGT = 0.7Tw + 0.2Tg + 0.1Td ```
 
