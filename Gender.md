@@ -14,3 +14,8 @@ It has been chosen only to let the user choose between these two values as this 
 |    0   | Female      | *default* |        
 |    1   | Male        |           |        
 |        |             |           |        
+
+
+## Where in the code?
+*[https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/onboarding/OnBoardingFragment_Gender.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/onboarding/OnBoardingFragment_Gender.java)
+* [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/settings/SettingsFragment.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/settings/SettingsFragment.java)
