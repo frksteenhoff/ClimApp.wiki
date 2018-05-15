@@ -21,4 +21,4 @@
   * [[Onboarding complete]]
 
 # Other
-[[Preference template]]
+* [[Preference template]]
