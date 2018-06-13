@@ -1,6 +1,6 @@
 | Physical name                                                | Logical name | Type         | Comment   |
 | -------------------------------------------------------------|:-------------|:-------------|:----------|
-| Weight                                                       | User's weight| double       |           |
+| Weight                                                       | User's weight| int          |           |
 
 ## Description
 Setting the user's weight in the chosen unit. The weight will always be converted to SI-unit, kg, in order to be used in other calculations.
