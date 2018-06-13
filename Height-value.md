@@ -13,7 +13,7 @@ User sets his height to be 1.8 meter. The value of the index position is saved t
 
 ## Value Set 
 
-Floating point values in range 1.20 - 2.40*m*   (3.11-7.12*ft*)
+Floating point values in range 1.20 - 2.40*m*   (4ft- 7ft 7")
 
 ## Where in the code?
 * OnboardingFragment_Height.java [https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/onboarding/OnBoardingFragment_Height.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/example/android/climapp/onboarding/OnBoardingFragment_Height.java)
