@@ -13,7 +13,7 @@ The different parameters needed, and fetched from OWM, is listed below and will 
   * fog
   * rain
   * cloud fraction
-  * cloud type
+  
 * **WBGT calculations** (based on results from solar irradiation calculations)
   * pressure
   * humidity
