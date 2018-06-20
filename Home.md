@@ -1,5 +1,5 @@
 ### The contents of this repository
-These pages documents the "ClimApp" app created for the ERA4CS climate project. As the prototype for this app is being developed, the logic and models behind it will be documented here.
+These pages documents the development of the mobile climate application, "ClimApp", created for the ERA4CS climate project. As the prototype for this app is being developed, the logic and models behind it will be documented here.
 
 This repository will include code and documentation of the app which is to be developed in the project based on the research made by the different partners involved in the ClimApp project. 
 
