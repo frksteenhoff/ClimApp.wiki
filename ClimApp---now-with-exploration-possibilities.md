@@ -3,12 +3,12 @@ ClimApp Theme Day, October 28th, Lund
 _This version of ClimApp has not been made available on Google Play, that is why you have to download it from here to try out the new functionality._
 ## How to install
 * Download [this file](https://github.com/frksteenhoff/ClimApp/blob/master/climapp_with_coordinates.apk) on your Android device. 
-  * If you get this screen when you click on the link, open the page in `Desktop view` -- this will give you the ability to `Download` (button in the mid-section to the right) the file, which is exactly what we want.
+  * If you get the screen shown below when you click on the link, open the page in `Desktop view` (click on the text marked in red) -- this will give you the ability to `Download` (button in the mid-section to the right, marked in red) the file, which is exactly what we want.
 
 <img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/ClimApp_getfile2.jpg" alt="drawing" width="300"/>   <img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/ClimApp_getfile.jpg" alt="drawing" width="300"/>   
-* Open the file - you smartphone will recognize the file type and open it as an app.
+* Open the file - you smartphone will recognize the file type and ask you for permission to install it on your device.
 
-Remember that this file only is compatible with Android phones with an `API level >= 19` running `Android 4.4` or above.
+_Remember that this file only is compatible with Android phones with an `API level >= 19` running `Android 4.4` or above._
 
 If you don't know which version of Android you are running, follow [this guide](https://its.uiowa.edu/support/article/2803) to find out.
 
