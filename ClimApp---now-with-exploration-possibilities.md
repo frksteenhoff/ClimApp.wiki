@@ -1,0 +1,22 @@
+_This version of ClimApp has not been made available on Google Play, that is why you have to download it from here to try out the new functionality._
+## How to install
+* Download [this file](https://github.com/frksteenhoff/ClimApp/blob/master/climapp_with_coordinates.apk) on your Android device. 
+* Open the file - you smartphone will recognize the file type and open it as an app.
+
+Remember that this file only is compatible with Android phones with an `API level >= 19` running `Android 4.4` or above.
+
+If you don't know which version of Android you are running, follow [this guide](https://its.uiowa.edu/support/article/2803) to find out.
+
+## How to use
+When you open the app, you will be presented with a series of onboarding screens. When you have gone through them, follow these steps:
+* To enable you to input custom coordinates in the app, navigate to the `Settings` pane and enable the _Explore_ setting, as shown below:
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/ClimApp_settings_explore.jpg" alt="drawing" width="200"/>
+
+* When this is done navigate back to the `Dashboard` pane. Now you should see a new view like the one indicated in red below: 
+<img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/ClimApp_dashboard_explore.jpg" alt="drawing" width="200"/>
+
+**Description**
+
+1) This is where you will input your desired latitude and longitude
+2) Use this link in order to get your latitude/longitude coordinated from desired city name
+3) When you have input the coordinates correctly in 1), press Explore to use your coordinates in order to fetch weather data.
