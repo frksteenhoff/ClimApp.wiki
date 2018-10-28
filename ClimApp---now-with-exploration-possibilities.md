@@ -1,3 +1,5 @@
+ClimApp Theme Day, October 28th, Lund
+
 _This version of ClimApp has not been made available on Google Play, that is why you have to download it from here to try out the new functionality._
 ## How to install
 * Download [this file](https://github.com/frksteenhoff/ClimApp/blob/master/climapp_with_coordinates.apk) on your Android device. 
