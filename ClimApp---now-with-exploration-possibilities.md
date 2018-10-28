@@ -18,7 +18,7 @@ _Remember that this file only is compatible with Android phones with an `API lev
 If you don't know which version of Android you are running, follow [this guide](https://its.uiowa.edu/support/article/2803) to find out.
 
 ## How to use
-When you open the app, you will be presented with a series of onboarding screens. When you have gone through them, follow these steps:
+When you open the app, you will be presented with a series of onboarding screens (to personalize the app). When you have gone through them, follow these steps:
 * To enable you to input custom coordinates in the app, navigate to the `Settings` pane and enable the _Explore_ setting, as shown below:
 <img src="https://github.com/frksteenhoff/ClimApp/blob/master/img/ClimApp_settings_explore.jpg" alt="drawing" width="200"/>
 
@@ -27,6 +27,6 @@ When you open the app, you will be presented with a series of onboarding screens
 
 **Description of view**
 
-1) This is where you will input your desired latitude and longitude
+1) This is where you will input your desired [latitude and longitude](https://gisgeography.com/latitude-longitude-coordinates/) if you don't know the coordinates for your desired city/location, use the link provided in 2).
 2) Use this link in order to find your latitude/longitude coordinates from the desired city name
-3) When you have input the coordinates correctly in 1) in the app, press `Explore` to use your coordinates in order to fetch weather data.
+3) When you have input the coordinates from 2) correctly in 1) in the app, press `Explore` to use your coordinates in order to fetch weather data.
