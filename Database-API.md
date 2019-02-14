@@ -1,5 +1,11 @@
 ## Database
 
+The overall setup on the server looks similar to this (fetched from this website: [https://www.simplifiedcoding.net/android-mysql-tutorial-to-perform-basic-crud-operation/](https://www.simplifiedcoding.net/android-mysql-tutorial-to-perform-basic-crud-operation/)
+
+![](https://github.com/frksteenhoff/ClimApp/blob/master/Conceptual%20drawings/server/app_server_setup.png)
+
+The mobile application sends an HTTP request to the server through the PHP API. If the request is a valid API request the data is either stored or retrieved from the database.
+
 ### API
 Created on the server hosted by DTU Byg.
 
