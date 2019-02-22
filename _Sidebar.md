@@ -6,6 +6,7 @@
 * [[Recommended Alert Limit]]
 * [[Weather data]]
 * [[Shared preferences]]
+* [[Database API]]
   * **User information**
     * [[Acclimatization]]
     * [[Activity level]]
