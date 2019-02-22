@@ -1,4 +1,10 @@
-This page holds the values shown in the feedback module and the iterations as we have progressed. The feedback module lets the user give feedback on his her experience of the day based on a relative understanding of your own work environment.
+This page shows an overview of the questions and the text values shown in the feedback module. Currently the feedback module consist of three questions regarding:
+
+* Hydration
+* Activity
+* Clothing
+
+For each new iteration a new table is added. The feedback module lets the user give feedback on his her experience of the day based on a relative understanding of your own work environment.
 
 ## Current design
 <img src="https://lh3.googleusercontent.com/ujny5ZDmM1Zbv8DdLYKip4WW1K475hoKZEtHi-KQZoTTSH1D6eENy4V9RwZ91iSAKXb2YFGqm0LWkLtq-D8kDDgkh7QYBt4w_xwUJsDaYGlY3iI4jUxgTD6Y0NuRi_ufDYrX-B8X6wO1__oHC2pqh6fJ55qLy8QJDJxDujIhvtxTW29-RReQQ9_ebWxpLLogzXiUBxbbST70-4XWkIbmY20tmIGKhZygVyPGyO96ym3x-g5utAFudc_S9VurvtCUhASDRAfue2miVdk-cuxuPdZnLrvZXHH8yfNxlVC4KWo8vJ7bKkWXZYafpXwzAfJfLK2aXhVUysPUsi3KXJi7LsEOF1U_KcYj7AdPWS2dBGriqmIU0-a61CsP-IiOeAiChEc1wgvmT_Rezq1hA7JSoRTzbkNiv73BNtnGFAcYxkFWYSXrfY5xZyGzhzRnSLyfwBDkIUAVXkN-ldZAzj-gibY2oKD8hgMhV1BBFo1dH5pjaRWOAxXvV3H_je0wvODQHnBtfD7i543sxya7cUrDCvrt8aJPC3thfTzW7CkDQl-MtaHGyFmQdef6KVwJmt9nTRkb75Go1SA1Szvuy6S_CDssaVtdnJRWOBO8m3DxMnSjgSqvTSmRJ9h4R53uLgFmPKmhkEBxD_CZnKtguabGsRsJaOQ0bEjE=w522-h927-no" width="300"/>
