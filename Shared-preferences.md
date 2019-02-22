@@ -7,7 +7,7 @@ All shared preferences are stored in [ApplicationConstants.java](https://github.
 ## Preference overview
 | Physical name                                                | Logical name | Format       | Comment   |
 | -------------------------------------------------------------|:-------------|:-------------|:----------|
-| [`Unit`](https://github.com/frksteenhoff/ClimApp/wiki/Unit)  | Measuring unit      | int          |           |
+| [`GUID`](https://github.com/frksteenhoff/ClimApp/wiki/GUID)  | Global user ID| String          |           || [`GUID`](https://github.com/frksteenhoff/ClimApp/wiki/Unit)  | Measuring unit      | int          |           |
 | [`Age`](https://github.com/frksteenhoff/ClimApp/wiki/Age)    | User age            | int          |           |
 | [`Age_onboarding`](https://github.com/frksteenhoff/ClimApp/wiki/Age_onboarding)    | User age input at onboarding                         | string | <DMMYYYY> |    
 | [`gender`](https://github.com/frksteenhoff/ClimApp/wiki/Gender) | User gender      | int          |           |
