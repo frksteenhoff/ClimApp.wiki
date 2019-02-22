@@ -4,9 +4,8 @@ This page holds the values shown in the feedback module and the iterations as we
 Iteration 2 is currently the newest version of the feedback module.
 Iteration 1 was changed as the questions for hydration and activity should be more relative like clothing.
 
-## Iteration 2
 ### Hydration
-**Question: How were your drinking needs?**
+> **Question: How were your drinking needs?**
 
 | Rating value  | Text  | Comment  |
 |---|---|---|
@@ -16,31 +15,9 @@ Iteration 1 was changed as the questions for hydration and activity should be mo
 | 4 | Higher than expected  |   |
 | 5 | Much higher than expected  |   |
 
-### Activity
-**Question: Did you take more breaks today than you expected?**
+#### Old (outdated)
+> **Question: How much have you been drinking today?**
 
-| Rating value  | Text  | Comment  |
-|---|---|---|
-| 1 | Not exhausted at all  |   |
-| 2 | Less exhausted than usual  |   |
-| 3 | Normal  |   |
-| 4 | More exhausted than usual  |   |
-| 5 | A lot more exhausted than usual  |   |
-
-### Clothing
-**Question: How would you evaluate the amount of clothing you wore today?**
-
-| Rating value  | Text  | Comment  |
-|---|---|---|
-| 1 | Much less than needed  |   |
-| 2 | Less than needed  |   |
-| 3 | I wore the right amount of clothing  |   |
-| 4 | A little too much clothing  |   |
-| 5 | A lot more than needed  |   |
-
-----
-## <span style="color:red">Iteration 1 - outdated</span>
-### Hydration
 | Rating value  | Text  | Comment  |
 |---|---|---|
 | 1 |  Nothing  |   |
@@ -50,6 +27,20 @@ Iteration 1 was changed as the questions for hydration and activity should be mo
 | 5 | more than 5 glasses of water  |   |
 
 ### Activity
+> **Question: Did you take more breaks today than you expected?**
+
+| Rating value  | Text  | Comment  |
+|---|---|---|
+| 1 | Not exhausted at all  |   |
+| 2 | Less exhausted than usual  |   |
+| 3 | Normal  |   |
+| 4 | More exhausted than usual  |   |
+| 5 | A lot more exhausted than usual  |   |
+
+
+#### Old (outdated)
+> **Question: How many breaks did you take?**
+
 | Rating value  | Text  | Comment  |
 |---|---|---|
 | 1 | No breaks  |   |
@@ -59,8 +50,9 @@ Iteration 1 was changed as the questions for hydration and activity should be mo
 | 5 | more than 2 breaks in addition to lunch break  |   |
 
 
-
 ### Clothing
+> **Question: How would you evaluate the amount of clothing you wore today?**
+
 | Rating value  | Text  | Comment  |
 |---|---|---|
 | 1 | Much less than needed  |   |
@@ -68,3 +60,4 @@ Iteration 1 was changed as the questions for hydration and activity should be mo
 | 3 | I wore the right amount of clothing  |   |
 | 4 | A little too much clothing  |   |
 | 5 | A lot more than needed  |   |
+
