@@ -2,6 +2,8 @@ This page documents all the different shared user preferences within the app, re
 
 To see the value set for each of the preferences and to get a description of the related content, click the name of the desired preference.
 
+All shared preferences are stored in [ApplicationConstants.java](https://github.com/frksteenhoff/ClimApp/blob/master/ClimApp/app/src/main/java/com/android/climapp/utils/ApplicationConstants.java) together with some other constants that are used throughout the app for consistency.
+
 ## Preference overview
 | Physical name                                                | Logical name | Format       | Comment   |
 | -------------------------------------------------------------|:-------------|:-------------|:----------|
