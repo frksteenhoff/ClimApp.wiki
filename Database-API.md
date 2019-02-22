@@ -7,23 +7,23 @@ The overall setup on the server looks similar to this (fetched from this website
 The mobile application sends an HTTP request to the server through the PHP API. If the request is a valid API request the data is either stored or retrieved from the database.
 
 ### API
-Created on the server hosted by DTU Byg.
+Created on the server hosted by DTU Byg. All parameters are [shared preferences](https://github.com/frksteenhoff/ClimApp/wiki/Shared-preferences), each parameter links to the related preference description.
 
 Base URL: `http://localhost/ClimAppAPI/v1/ClimAppApi.php`
 
 | **URL** | **Method** | **Parameter(s)** |
 |---|---|---|
-| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=createUserRecord | `POST` | _id, age, gender, height, weight, unit  |
+| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=createUserRecord | `POST` | [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), [age](https://github.com/frksteenhoff/ClimApp/wiki/Age), [gender](https://github.com/frksteenhoff/ClimApp/wiki/Gender), [height](https://github.com/frksteenhoff/ClimApp/wiki/Height-value), [weight](https://github.com/frksteenhoff/ClimApp/wiki/Weight), [unit](https://github.com/frksteenhoff/ClimApp/wiki/Unit)  |
 | http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=getUsers      | `GET`  |   |
-| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUser       | `POST` | _id, age, gender, height, weight, unit  |
-| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUserAge    | `POST` | _id, age  |
-| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUserGender | `POST` | _id, gender  |
-| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUserHeight | `POST` | _id, height  |
-| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUserWeight | `POST` | _id, weight  |
-| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=deleteUser&_id= `userId`       | `GET` | _id  |
-| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=createWeatherRecord | `POST` |  _id, longitude, latitude, temperature, wind_speed, humidity, cloudiness, activity_level  |
+| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUser       | `POST` | [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), [age](https://github.com/frksteenhoff/ClimApp/wiki/Age), [gender](https://github.com/frksteenhoff/ClimApp/wiki/Gender), [height](https://github.com/frksteenhoff/ClimApp/wiki/Height-value), [weight](https://github.com/frksteenhoff/ClimApp/wiki/Weight), [unit](https://github.com/frksteenhoff/ClimApp/wiki/Unit)  |
+| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUserAge    | `POST` | [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), [age](https://github.com/frksteenhoff/ClimApp/wiki/Age) |
+| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUserGender | `POST` | [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), [gender](https://github.com/frksteenhoff/ClimApp/wiki/Gender)  |
+| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUserHeight | `POST` | [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), [height](https://github.com/frksteenhoff/ClimApp/wiki/Hight-value) |
+| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUserWeight | `POST` | [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), [weight](https://github.com/frksteenhoff/ClimApp/wiki/Weight)  |
+| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=deleteUser&_id= `userId`       | `GET` |  [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID) |
+| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=createWeatherRecord | `POST` |   [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), longitude, latitude, temperature, wind_speed, humidity, cloudiness, [activity_level](https://github.com/frksteenhoff/ClimApp/wiki/Activity-level) |
 | http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=getWeather         | `GET`  |    |
-| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=createFeedbackRecord  | `POST` |  user_id, type, rating, txt  |
+| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=createFeedbackRecord  | `POST` |   [user_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), type, rating, txt  |
 | http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=getFeedback        | `GET`  |    |
 
 Localhost will of course be substituted with the global IP address of the server.
