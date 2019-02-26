@@ -1,4 +1,4 @@
-## Database
+## Database server setup
 
 The overall setup on the server looks similar to this (fetched from this website: [https://www.simplifiedcoding.net/android-mysql-tutorial-to-perform-basic-crud-operation/](https://www.simplifiedcoding.net/android-mysql-tutorial-to-perform-basic-crud-operation/)
 
