@@ -18,7 +18,17 @@ This page gives an overview of all the tables in the ClimApp database.
   * [API calls and parameters](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/Conceptual%20drawings/ClimApp_DatabaseUpdates.vsdx)
 
 ## Entity Relationship Diagram
-![Relationships between tables](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/Conceptual%20drawings/climappERD.PNG)
+![Relationships between tables](https://github.com/frksteenhoff/ClimApp/blob/master/Conceptual%20drawings/erdiagram.PNG)
+
+### Generating ER diagram in PHPMyAdmin
+* Log in to PHPMyAdmin
+* In the side bar to the left, choose `climapp` (see image below if something is unclear)
+* In the view that open, click on `Designer`
+* Below the database overview is shown, rearrange the table and choose `Save page as` to save an image
+* Add the file to the [Coneptual drawings folder](https://github.com/frksteenhoff/ClimApp/tree/master/Conceptual%20drawings) and change the link to the file on this page to match (or overwrite to minimize work).
+
+![How to](https://github.com/frksteenhoff/ClimApp/blob/master/Conceptual%20drawings/er_diagram_how_to.PNG)
+* 
 
 ## Tables
 This section includes all tables in the database their relations to other tables is shown above in the entity relationship diagram.
