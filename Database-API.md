@@ -38,7 +38,7 @@ Base URL: `http://localhost/ClimAppAPI/v1/ClimAppApi.php`
 | http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUserHeight | `POST` | [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), [height](https://github.com/frksteenhoff/ClimApp/wiki/Hight-value) |
 | http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=updateUserWeight | `POST` | [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), [weight](https://github.com/frksteenhoff/ClimApp/wiki/Weight)  |
 | http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=deleteUser&_id= `userId`       | `GET` |  [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID) |
-| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=createWeatherRecord | `POST` |   [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), longitude, latitude, temperature, wind_speed, humidity, cloudiness, [activity_level](https://github.com/frksteenhoff/ClimApp/wiki/Activity-level), temp_min, temp_max |
+| http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=createWeatherRecord | `POST` |   [_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), longitude, latitude, city, temperature, wind_speed, humidity, cloudiness, [activity_level](https://github.com/frksteenhoff/ClimApp/wiki/Activity-level), [acclimatization](https://github.com/frksteenhoff/ClimApp/wiki/Acclimatization), temp_min, temp_max |
 | http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=getWeather         | `GET`  |    |
 | http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=createFeedbackRecord  | `POST` |   [user_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), type, rating, txt  |
 | http://localhost/ClimAppAPI/v1/ClimAppApi.php?apicall=getFeedback        | `GET`  |    |
