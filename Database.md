@@ -5,7 +5,7 @@ This page gives an overview of all the tables in the ClimApp database.
 
 **Code:**
 * Database (on server)
-* [Java code](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/ClimApp/app/src/main/java/com/android/climapp/data/Api.java) (and related classes that implement URL)
+* [Java API string](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/ClimApp/app/src/main/java/com/android/climapp/data/Api.java) (and related classes that implement URL, any or all of [these](https://github.com/frksteenhoff/ClimApp/tree/dev_heste/ClimApp/app/src/main/java/com/android/climapp/settings))
 * PHP code (on server)
   * `ClimAppAPI.php` (create new version)
   * `DbOperation.php`
