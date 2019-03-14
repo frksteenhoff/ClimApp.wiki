@@ -22,6 +22,7 @@ The mobile application sends an HTTP request to the server through the PHP API. 
 * [[Database API]] (this)
 * Visio 
   * [API calls and parameters](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/Conceptual%20drawings/ClimApp_DatabaseUpdates.vsdx)
+* [[Database update triggers]]
 
 ## API
 Created on the server hosted by DTU Byg. All parameters are [shared preferences](https://github.com/frksteenhoff/ClimApp/wiki/Shared-preferences), each parameter links to the related preference description.
