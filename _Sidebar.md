@@ -10,6 +10,7 @@
 **Server/database/API**
   * [[Database]]
   * [[Database API]]
+  * [[Feedback module]]
 
  **User information**
    * [[Acclimatization]]
