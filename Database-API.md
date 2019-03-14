@@ -11,7 +11,7 @@ The mobile application sends an HTTP request to the server through the PHP API. 
 
 **Code:**
 * Database (on server)
-* [Java code](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/ClimApp/app/src/main/java/com/android/climapp/data/Api.java) (and related classes that implement URL)
+* [Java API string](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/ClimApp/app/src/main/java/com/android/climapp/data/Api.java) (and related classes that implement URL, any or all of [these](https://github.com/frksteenhoff/ClimApp/tree/dev_heste/ClimApp/app/src/main/java/com/android/climapp/settings))
 * PHP code (on server)
   * `ClimAppAPI.php` (create new version)
   * `DbOperation.php`
@@ -23,7 +23,7 @@ The mobile application sends an HTTP request to the server through the PHP API. 
 * Visio 
   * [API calls and parameters](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/Conceptual%20drawings/ClimApp_DatabaseUpdates.vsdx)
 
-### API
+## API
 Created on the server hosted by DTU Byg. All parameters are [shared preferences](https://github.com/frksteenhoff/ClimApp/wiki/Shared-preferences), each parameter links to the related preference description.
 
 Base URL: `http://localhost/ClimAppAPI/v1/ClimAppApi.php`
