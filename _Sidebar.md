@@ -10,6 +10,7 @@
 **Server/database/API**
   * [[Database]]
   * [[Database API]]
+  * [[Database update triggers]]
   * [[Feedback module]]
 
  **User information**
