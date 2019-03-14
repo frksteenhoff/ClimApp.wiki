@@ -2,6 +2,8 @@ From within the app, several action trigger a database update. This page gives a
 
 For each flow chart the API call used is shown.
 
+All images below is taken from the Visio file [ClimApp_DatabaseUpdates.vsdx](https://github.com/frksteenhoff/ClimApp/blob/master/Conceptual%20drawings/ClimApp_DatabaseUpdates.vsdx)
+
 Read more about the database [here](https://github.com/frksteenhoff/ClimApp/wiki/Database)
 
 ## Overview
