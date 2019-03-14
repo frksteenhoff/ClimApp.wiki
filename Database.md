@@ -16,6 +16,7 @@ This page gives an overview of all the tables in the ClimApp database.
 * [[Database API]]
 * Visio 
   * [API calls and parameters](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/Conceptual%20drawings/ClimApp_DatabaseUpdates.vsdx)
+* [[Database update triggers]]
 
 ## Entity Relationship Diagram
 ![Relationships between tables](https://github.com/frksteenhoff/ClimApp/blob/master/Conceptual%20drawings/erdiagram.PNG)
