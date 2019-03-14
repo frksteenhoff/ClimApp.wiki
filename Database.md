@@ -59,12 +59,12 @@ This section includes all tables in the database their relations to other tables
 | created_on :key: | timestamp |  |
 | longitude | decimal(11,8) |  |
 | latitude | decimal(11,8) |  |
-| city | Varchar(30) | :exclamation: Not implemented yet. |
+| city | Varchar(30) | City name related to lon/lat pair |
 | temperature | decimal(5,2) | Stored in the database in Kelvin. |
 | wind_speed | decimal(6,3) | m/s |
 | humidity | decimal(3,2) | Value between 0 and 1 |
 | cloudiness |decimal(3,2)  | Value between 0 and 1 |
-| acclimatization | int(1)| 0 - not acclimatized, 1 - acclimatized :exclamation: Not implemented yet. |
+| acclimatization | int(1)| 0 - not acclimatized, 1 - acclimatized (0 as default) |
 | activity_level | Text | Values: "low", "very low" "medium" "high" "very high" |
 | temp_min | decimal(5,2) | Calculated minimal temperature. Stored in the database in Kelvin. |
 | temp_max | decimal(5,2) | Calculated minimal temperature. Stored in the database in Kelvin.  |
