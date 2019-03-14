@@ -53,7 +53,7 @@ This section includes all tables in the database their relations to other tables
 | wind_speed | decimal(6,3) | m/s |
 | humidity | decimal(3,2) | Value between 0 and 1 |
 | cloudiness |decimal(3,2)  | Value between 0 and 1 |
-| acclimatization | boolean | :exclamation: Not implemented yet. |
+| acclimatization | int(1)| 0 - not acclimatized, 1 - acclimatized :exclamation: Not implemented yet. |
 | activity_level | Text | Values: "low", "very low" "medium" "high" "very high" |
 | temp_min | decimal(5,2) | Calculated minimal temperature. Stored in the database in Kelvin. |
 | temp_max | decimal(5,2) | Calculated minimal temperature. Stored in the database in Kelvin.  |
