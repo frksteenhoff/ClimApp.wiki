@@ -40,7 +40,7 @@ When the user open the app for the first time he or she is prompter to provide t
 **Documentation:**
 * [[Database]] 
   * Generate new ER diagram and add in [[Database]] 
-* [[Database API]] (this)
+* [[Database API]] 
 * Visio 
   * [API calls and parameters](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/Conceptual%20drawings/ClimApp_DatabaseUpdates.vsdx)
-* [[Database update triggers]]
+* [[Database update triggers]] (this)
