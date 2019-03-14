@@ -1,6 +1,21 @@
 This page gives an overview of all the tables in the ClimApp database.
 
-*When updating the database remember the dependencies to the PHP API and the devices using it.*
+## Changes
+*When changing database structure or API remember the dependencies to the PHP API and the code of the devices using it.*
+
+**Code:**
+* Database (on server)
+* [Java code](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/ClimApp/app/src/main/java/com/android/climapp/data/Api.java) (and related classes that implement URL)
+* PHP code (on server)
+  * `ClimAppAPI.php` (create new version)
+  * `DbOperation.php`
+
+**Documentation:**
+* [[Database]] (this)
+  * Generate new ER diagram and add in [[Database]] (here)
+* [[Database API]]
+* Visio 
+  * [API calls and parameters](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/Conceptual%20drawings/ClimApp_DatabaseUpdates.vsdx)
 
 ## Entity Relationship Diagram
 ![Relationships between tables](https://github.com/frksteenhoff/ClimApp/blob/dev_heste/Conceptual%20drawings/climappERD.PNG)
