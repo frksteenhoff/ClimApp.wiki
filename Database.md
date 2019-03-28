@@ -60,7 +60,7 @@ This section includes all tables in the database their relations to other tables
 | longitude | decimal(11,8) |  |
 | latitude | decimal(11,8) |  |
 | city | Varchar(30) | City name related to lon/lat pair |
-| temperature | decimal(5,2) | Stored in the database in Kelvin. |
+| temperature | decimal(5,2) | Stored in the database in Celcius (from new version). |
 | wind_speed | decimal(6,3) | m/s |
 | humidity | decimal(3,2) | Value between 0 and 1 |
 | cloudiness |decimal(3,2)  | Value between 0 and 1 |
