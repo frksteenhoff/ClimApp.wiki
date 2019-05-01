@@ -7,6 +7,9 @@
 * [[Weather data]]
 * [[Shared preferences]]
 
+**Testing**
+  * [[Unit and UI testing of ClimApp]]
+
 **Server/database/API**
   * [[Database]]
   * [[Database API]]
