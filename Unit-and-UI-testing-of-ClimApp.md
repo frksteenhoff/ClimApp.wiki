@@ -25,6 +25,9 @@ ClimApp/cordova/climapp/www/js*
 ClimApp/cordova/climapp/www/js/test*
 ```
 
+### Run tests
+`npm run test`
+
 ## UI tests (integration)
 * Framework: [Appium](http://appium.io/)
 * Guide to setup and understanding Appium and WebDriver API: https://docs.microsoft.com/en-us/visualstudio/cross-platform/tools-for-cordova/debug-test/appium-setup?view=toolsforcordova-2017
