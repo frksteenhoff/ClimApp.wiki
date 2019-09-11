@@ -6,6 +6,7 @@
 * [[Recommended Alert Limit]]
 * [[Weather data]]
 * [[Shared preferences]]
+* [[Translation procedure]]
 
 **Testing**
   * [[Unit and UI testing of ClimApp]]
