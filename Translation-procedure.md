@@ -14,6 +14,21 @@ This page describes the procedure one has to go through in order to add a new fi
 | `wheels` | All text related to wheels in ClimApp | ✔️|
 | `list_options` | Option to choose from (used in `planning`) | - |   
 
+### Planning sheet content
+
+![planning](https://github.com/frksteenhoff/ClimApp/blob/master/img/snap_translation_sheet.PNG)
+| Field | Description  | Comments |
+|--|--|--|
+| text type                |  | select by using drop down |
+| page name                |  | select by using drop down |  
+| wheel name               |  | this is done to make it easier to identify the place in the code that needs to be updated |  
+| text                     | the actual text to be added in the application | |  
+| current_id               |  | |  
+| suggested_id             |  | |  
+| static/API/system        |  | select by using drop down |  
+| concatednated text?      |  | |  
+| logic dependent on text? |  | |  
+
 ## How to add new text
 * **Open the [translation sheet](https://docs.google.com/spreadsheets/d/13QzS_wmYIXpsExiNbIdPIEqERfDzqI-EGiyq9tmiZC0/edit?usp=sharing)**
 * **Go to the pane `planning` and fill out:**
