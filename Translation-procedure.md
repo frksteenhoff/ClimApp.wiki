@@ -2,6 +2,18 @@ This page describes the procedure one has to go through in order to add a new fi
 
 *As the procedure is not finalized yet, this page will be updated continuously during the following days*
 
+## Structure of the translation sheet
+**Panes**
+
+| Pane | Description | Needed to update translations? |
+|--|--|--|
+| `template` | An overview of the content of the translation sheet | - |
+| `planning` | The master file including all information about the different text used in ClimApp and suggested ids | ✔️ | 
+| `text` | All single word text in ClimApp | ✔️  |
+| `toasts` | All toast text ClimApp | ✔️ |
+| `wheels` | All text related to wheels in ClimApp | ✔️|
+| `list_options` | Option to choose from (used in `planning`) | - |   
+
 ## How to add new text
 * **Open the [translation sheet](https://docs.google.com/spreadsheets/d/13QzS_wmYIXpsExiNbIdPIEqERfDzqI-EGiyq9tmiZC0/edit?usp=sharing)**
 * **Go to the pane `planning` and fill out:**
