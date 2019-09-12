@@ -95,6 +95,9 @@ The planning sheet contains all information about the different text used in Cli
      * `ClimApp\cordova\climapp\www\translations` to 
      * `ClimApp\cordova\climapp\www\translations/arhcive`
 * **Run the `convertTranslationsCSVToJSON.py` file in** *ClimApp\cordova\climapp\www\translations*  (it will generate a `translations.json` file.)
+  * *The log output from a successful run of the script is shown below*
   * *Make sure that new languages are updated in all panes, for all values!*
   * The script will tell you if something is off, check the log.
 * Run the application to test that the new translation have been added as expected
+
+![planning](https://github.com/frksteenhoff/ClimApp/blob/master/img/script_dump.PNG)
