@@ -2,6 +2,14 @@ This page describes the procedure one has to go through in order to add a new fi
 
 *As the procedure is not finalized yet, this page will be updated continuously during the following days*
 
+### Overview
+* Structure of translation sheet
+  * Panes
+  * Planning sheet content
+* How to add new text to ClimApp
+  * General procedure
+  * Updating the ClimApp JSON translation file for the app
+
 ## Structure of the translation sheet
 This section gives an introduction to the Excel sheet and how to understand and update its content.
 
@@ -37,6 +45,7 @@ The translation sheet has a total of 6 panes, `template`, `strings`, `toasts`, `
 | logic dependent on text? | is the text in the field used directly as part of any logic (if so, it is important to also change the dependent text in the code) | |  
 
 ## How to add new text
+### General procedure
 * **Open the [translation sheet](https://docs.google.com/spreadsheets/d/13QzS_wmYIXpsExiNbIdPIEqERfDzqI-EGiyq9tmiZC0/edit?usp=sharing)**
 * **Go to the pane `planning` and fill out:**
   * `text types` - (use the drop down menu)
@@ -55,7 +64,7 @@ The translation sheet has a total of 6 panes, `template`, `strings`, `toasts`, `
 * **Add the translations for all languages available in each pane (`en`, `da`, `nl` etc.)**
 * **If the translations has not already been approved, get the translations approved by xx**
 
-### Updating the ClimApp JSON translation file
+### Updating the ClimApp JSON translation file for the app
 **For developers** 
 * Convert the pane(s) with new information to a `.csv`-file by clicking *File -> Download -> Comma separated values (.csv)*
 * Save the file in the xx folder as:
