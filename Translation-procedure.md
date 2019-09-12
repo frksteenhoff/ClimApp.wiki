@@ -29,6 +29,24 @@ The translation sheet has a total of 6 panes, `template`, `strings`, `toasts`, `
 | `list_options` | Option to choose from (used in `planning`) | - |   
 
 ### Planning sheet content
+The planning sheet contains all information about the different text used in ClimApp. The text is divided into different section depending on what kind of string it is. 
+* Most single-word strings and two-word string are labelled as `strings` and get the prefix `str_`. These strings are often used as labels, headers in panels or as button texts.
+* All text shown in toasts are labelled as toasts and have the prefix `toast`
+* Text used in wheels, (title, description and labels) are labelled `wheels` and stored in JSON object structures as the one below. This follows the structure as already implemented in ClimApp.
+```
+"wheels": {
+        "activity": {
+            "title": {
+                "en": "What is your activity level?",
+                "da": "Hvad er dit aktivitetsniveau?"
+            },
+            "description": {
+                "rest": {
+                    "en": "Resting, sitting at ease.\\nBreathing not challenged.",
+                    "da": "Hviler, sidder i ro. Vejrtr\u00e6kning ikke udfordret"
+                },
+  ...
+```
 
 ![planning](https://github.com/frksteenhoff/ClimApp/blob/master/img/snap_translation_sheet.PNG)
 
