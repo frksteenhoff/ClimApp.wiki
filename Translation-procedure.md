@@ -90,9 +90,11 @@ The planning sheet contains all information about the different text used in Cli
   * **wheels**: `climapp_translation_sheet_wheels.csv`
   * **toasts**: `climapp_translation_sheet_toasts.csv`
   * *this is important for the fiels to be able to be read by the python converter*
-* Run the `convertTranslationstoJSONfromCSV.py` file (it will generate a `translations.json` file.)
+* **Before converting the translations from CSV to JSON**
+  * Move the current `translations.json` file from: 
+     * `ClimApp\cordova\climapp\www\translations` to 
+     * `ClimApp\cordova\climapp\www\translations/arhcive`
+* **Run the `convertTranslationsCSVToJSON.py` file in** *ClimApp\cordova\climapp\www\translations*  (it will generate a `translations.json` file.)
   * *Make sure that new languages are updated in all panes, for all values!*
-* **Before moving the file to the ClimApp project**
-  * Move the current `translations.json` file from `ClimAppPath/translations` to `ClimAppPath/translations/arhcive`
-  * Copy the generated `translations.json` to `path` in `ClimAppPath/translations`
+  * The script will tell you if something is off, check the log.
 * Run the application to test that the new translation have been added as expected
