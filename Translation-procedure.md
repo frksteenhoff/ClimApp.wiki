@@ -56,6 +56,7 @@ The planning sheet contains all information about the different text used in Cli
 | page                     | The name of the HTML page where the information is used | select by using drop-down |  
 | wheel name               | An indication of the wheel that the information is used for | added to make it easier to identify the place in the code that needs to be updated |  
 | text                     | the actual text to be added in the application | |  
+| hasID?                   | Values 0 or 1 indicating whether an ID is given in the source code (this ID can be used when setting the text programatically) | This is shown as either red(no) or green (yes) in the spreadsheet. |  
 | current_id               | the element id of the text (if exist) in the code | |  
 | suggested_id             | the suggested field id to be referenced from the `translations.json` file | |  
 | static/API/system        | an indication of the type of the and how it is updated within the code | select by using drop-down |  
