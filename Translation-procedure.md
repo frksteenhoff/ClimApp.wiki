@@ -60,8 +60,8 @@ The translation sheet has a total of 6 panes, `template`, `strings`, `toasts`, `
      * `system` - a text value only used within the system
   * `Concatenated_text?` (0/1) - an indication of whether the text will be concatenated with other text (as this might increase the complexity of the implementation)
   * `Logic dependent on text?` (1/0) - an indication of whether the raw text is used directly in conjunction with any part of the code logic (if so, it is important that, if the text is changed, the dependent code is also changed)
-* **Based on whether your new text is for a wheel, general text or a toast, add the text to the associated pane `strings`, `toasts` or `wheels`**
-* **Add the translations for all languages available in each pane (`en`, `da`, `nl` etc.)**
+* **Add the text to the associated pane `strings`, `toasts` or `wheels`** (based on whether your new text is for a wheel, general text or a toast)
+* **Add the translations for all available language in each column (`en`, `da`, `nl` etc.)**
 * **If the translations has not already been approved, get the translations approved by xx**
 
 ### Updating the ClimApp JSON translation file for the app
@@ -73,6 +73,7 @@ The translation sheet has a total of 6 panes, `template`, `strings`, `toasts`, `
   * **toasts**: `climapp_translation_sheet_toasts.csv`
   * *this is important for the fiels to be able to be read by the python converter*
 * Run the `convertTranslationstoJSONfromCSV.py` file (it will generate a `translations.json` file.)
+  * *If new languages have been made available, make sure to update code to accomodate this* (will make a procedure handling this later)
 * **Before moving the file to the ClimApp project**
   * Move the current `translations.json` file from `ClimAppPath/translations` to `ClimAppPath/translations/arhcive`
   * Copy the generated `translations.json` to `path` in `ClimAppPath/translations`
