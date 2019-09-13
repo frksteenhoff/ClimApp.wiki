@@ -26,6 +26,7 @@ The translation sheet has a total of 6 panes, `template`, `strings`, `toasts`, `
 | `text` | All single-word (and some two-word) strings in ClimApp | ✔️  |
 | `toasts` | All toast text ClimApp | ✔️ |
 | `wheels` | All text related to wheels in ClimApp | ✔️|
+| `abbreviations` | List of all abbreviations used in the planning sheet (for streamlining purposes) | - |
 | `list_options` | Option to choose from (used in `planning`) | - |   
 
 ### Planning sheet content
