@@ -17,17 +17,20 @@ This section gives an introduction to the Excel sheet and how to understand and 
 
 ![planning](https://github.com/frksteenhoff/ClimApp/blob/master/img/snap_list_options.PNG)
 
-The translation sheet has a total of 6 panes, `template`, `strings`, `toasts`, `wheels`, `planning` and `list_options`. The different panes and their content is described below.
+The translation sheet has a total of 6 panes, `planning`, `labels`, `sentences`, `toasts`, `wheels`, `api`, `abbreviations`, `list_options` and `template`. The different panes and their content are described below.
 
 | Pane | Description | Needed to update translations? |
 |--|--|--|
-| `template` | An overview of the content of the translation sheet | - |
 | `planning` | The master file including all information about the different text used in ClimApp and suggested ids | ✔️ | 
-| `text` | All single-word (and some two-word) strings in ClimApp | ✔️  |
-| `toasts` | All toast text ClimApp | ✔️ |
+| `labels` | All single-word (and some two-word) strings in ClimApp | ✔️  |
+| `sentences` | All sentences used in ClimApp | ✔️  |
+| `toasts` | All toast text ClimApp (the text shown in pop-up window at bottom of screen) | ✔️ |
 | `wheels` | All text related to wheels in ClimApp | ✔️|
+| `api` | All text that is updated through Sensationmaps API (need a different procedure for translation) | ✔️  |
 | `abbreviations` | List of all abbreviations used in the planning sheet (for streamlining purposes) | - |
-| `list_options` | Option to choose from (used in `planning`) | - |   
+| `list_options` | Options to choose from (used in `planning`) | - |   
+| `template` | An overview of the content of the translation sheet | - |
+
 
 ### Planning sheet content
 The planning sheet contains all information about the different text used in ClimApp. The text is divided into different section depending on what kind of string it is. 
@@ -53,16 +56,17 @@ The planning sheet contains all information about the different text used in Cli
 
 | Field | Description  | Comments |
 |--|--|--|
-| text type                | The text type | select by using drop-down |
-| page                     | The name of the HTML page where the information is used | select by using drop-down |  
-| wheel name               | An indication of the wheel that the information is used for | added to make it easier to identify the place in the code that needs to be updated |  
-| text                     | the actual text to be added in the application | |  
-| hasID?                   | Values 0 or 1 indicating whether an ID is given in the source code (this ID can be used when setting the text programatically) | This is shown as either red(no) or green (yes) in the spreadsheet. |  
-| current_id               | the element id of the text (if exist) in the code | |  
-| suggested_id             | the suggested field id to be referenced from the `translations.json` file | |  
-| static/API/system        | an indication of the type of the and how it is updated within the code | select by using drop-down |  
-| concatenated text?      | an indication of whether the text in the code is concatenated with other text (might make the implementation a little more complex) | |  
-| logic dependent on text? | is the text in the field used directly as part of any logic (if so, it is important to also change the dependent text in the code) | |  
+| `text type`                | The text type | select by using drop-down |
+| `page`                     | The name of the HTML page where the information is used | select by using drop-down |  
+| `pane reference`           | The pane in which the translation for the field is located | Select by using drop-down | 
+| `wheel name`               | An indication of the wheel that the information is used for | added to make it easier to identify the place in the code that needs to be updated |  
+| `text`                     | the actual text to be added in the application | |  
+| `hasID?`                   | Values 0 or 1 indicating whether an ID is given in the source code (this ID can be used when setting the text programatically) | This is shown as either red(no) or green (yes) in the spreadsheet. |  
+| `current_id`               | the element id of the text (if exist) in the code | |  
+| `suggested_id`             | the suggested field id to be referenced from the `translations.json` file | |  
+| `static/API/system`        | an indication of the type of the and how it is updated within the code | select by using drop-down |  
+| `concatenated text?`      | an indication of whether the text in the code is concatenated with other text (might make the implementation a little more complex) | |  
+| `logic dependent on text?` | is the text in the field used directly as part of any logic (if so, it is important to also change the dependent text in the code) | |  
 
 ## How to add new text
 ### General procedure
