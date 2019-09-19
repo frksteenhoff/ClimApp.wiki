@@ -17,11 +17,11 @@ This section gives an introduction to the Excel sheet and how to understand and 
 
 ![planning](https://github.com/frksteenhoff/ClimApp/blob/master/img/snap_list_options.PNG)
 
-The translation sheet has a total of 6 panes, `planning`, `labels`, `sentences`, `toasts`, `wheels`, `api`, `abbreviations`, `list_options` and `template`. The different panes and their content are described below.
+The translation sheet has a total of 6 panes, `translation_guide`, `planning`, `labels`, `sentences`, `toasts`, `wheels`, `api`, `abbreviations`, `list_options` and `template`. The different panes and their content are described below.
 
 | Pane | Description | Needed to update translations? |
 |--|--|--|
-| `planning` | The master file including all information about the different text used in ClimApp and suggested ids | ✔️ | 
+| `translation_guide` | Page describing how to translate the contents of the translation sheet panes | - | | `planning` | The master file including all information about the different text used in ClimApp and suggested ids | ✔️ | 
 | `labels` | All single-word (and some two-word) strings in ClimApp | ✔️  |
 | `sentences` | All sentences used in ClimApp | ✔️  |
 | `toasts` | All toast text ClimApp (the text shown in pop-up window at bottom of screen) | ✔️ |
@@ -69,8 +69,9 @@ The planning sheet contains all information about the different text used in Cli
 | `logic dependent on text?` | is the text in the field used directly as part of any logic (if so, it is important to also change the dependent text in the code) | |  
 
 ## How to add new text
+Before going through the general procedure, read the contents of the `translation_guide` pane in the [translation sheet](https://docs.google.com/spreadsheets/d/13QzS_wmYIXpsExiNbIdPIEqERfDzqI-EGiyq9tmiZC0/edit?usp=sharing)
 ### General procedure
-* **Open the [translation sheet](https://docs.google.com/spreadsheets/d/13QzS_wmYIXpsExiNbIdPIEqERfDzqI-EGiyq9tmiZC0/edit?usp=sharing)**
+* **Open the translation sheet**
 * **Go to the pane `planning` and fill out:**
   * `text types` - (use the drop down menu)
   * `page` - the page where the information currently exist (use the drop down menu)
