@@ -7,7 +7,20 @@
 
 ![Task scheduler](https://github.com/frksteenhoff/ClimApp/blob/master/img/snap_task_scheduler.PNG)
 
+----
 ### Prediction model logic
 API call: `getIndoorPrediction`
-
+Retrieved parameters:
+* wo - windows open (0/1)
+* trv - thermostat level (1-5)
+* cy - construction year (1920-2010)
+* fa - floor area (40-200m^2)
+* no - number of occupants (1-5 people)
+* tao - air temperature outside (degrees celcius) optimally 3 temperature values now and two current
+* rho - relative humidity outside (%)
+* solar radiation (W/m^2)
+ 
 Starting job: `_extractParamsFromApp.bat`, location: Desktop
+
+#### Information flow
+![Task scheduler](https://github.com/frksteenhoff/ClimApp/blob/master/img/snap_task_scheduler.PNG)
