@@ -14,6 +14,7 @@
 **Server/database/API**
   * [[Database]]
   * [[Database API]]
+  * [[Jobs on server]]
   * [[Database update triggers]]
   * [[Feedback module]]
 
