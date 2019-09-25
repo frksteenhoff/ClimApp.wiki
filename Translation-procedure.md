@@ -31,6 +31,21 @@ The translation sheet has a total of 6 panes, `translation_guide`, `planning`, `
 | `list_options` | Options to choose from (used in `planning`) | - |   
 | `template` | An overview of the content of the translation sheet | - |
 
+#### Available languages
+Currently, the languages following languages are available in the app.
+* English (en)
+* Dutch (nl)
+* Danish (dk)
+* Norwegian (no/nn/nb)
+* Greek (el)
+* French (fr)
+* Spanish (es)
+* Italian (it)
+* German (de)
+ 
+*If new languages are added to the translation sheet, they also need to be added to the allowed languages in the codebase!* 
+
+To do this, the variable `availableLanguages` in the `getLanguage(locale)` method need to be updated.
 
 ### Planning sheet content
 **The planning sheet was used to create an overview of all strings in ClimApp when migrating from hard coded values to dynamically set values using the translation sheet. Updating this for each new text in the app might not be needed.**
