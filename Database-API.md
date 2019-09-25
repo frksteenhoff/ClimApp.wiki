@@ -45,6 +45,6 @@ Base URL: `https://climapp.byg.dtu.dk/ClimAppAPI/v1/ClimAppApi.php`
 | https://climapp.byg.dtu.dk/ClimAppAPI/v1/ClimAppApi.php?apicall=getWeather         | `GET`  |    |
 | https://climapp.byg.dtu.dk/ClimAppAPI/v1/ClimAppApi.php?apicall=createFeedbackRecord  | `POST` |   [user_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), question_combo_id, rating1, rating2, rating3, txt  |
 | https://climapp.byg.dtu.dk/ClimAppAPI/v1/ClimAppApi.php?apicall=getFeedback        | `GET`  |    |
-| https://climapp.byg.dtu.dk/ClimAppAPI/v2/ClimAppApi.php?apicall=getIndoorPrediction | `POST`  |    |
+| https://climapp.byg.dtu.dk/ClimAppAPI/v2/ClimAppApi.php?apicall=getIndoorPrediction | `POST`  |  wo, trv, cy, fa, no, tao, rho, sr  |
 
 Localhost has been replaced by the DNS provided by DTU Byg IT.
