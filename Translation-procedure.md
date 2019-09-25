@@ -33,6 +33,8 @@ The translation sheet has a total of 6 panes, `translation_guide`, `planning`, `
 
 
 ### Planning sheet content
+**The planning sheet was used to create an overview of all strings in ClimApp when migrating from hard coded values to dynamically set values using the translation sheet. Updating this for each new text in the app might not be needed.**
+
 The planning sheet contains all information about the different text used in ClimApp. The text is divided into different section depending on what kind of string it is. 
 * Most single-word strings and two-word string are labelled as `strings` and get the prefix `str_`. These strings are often used as labels, headers in panels or as button texts.
 * All text shown in toasts are labelled as toasts and have the prefix `toast`
@@ -86,25 +88,27 @@ Before going through the general procedure, read the contents of the `translatio
   * `Concatenated_text?` (0/1) - an indication of whether the text will be concatenated with other text (as this might increase the complexity of the implementation)
   * `Logic dependent on text?` (1/0) - an indication of whether the raw text is used directly in conjunction with any part of the code logic (if so, it is important that, if the text is changed, the dependent code is also changed)
 * **Add the text to the associated pane `strings`, `toasts` or `wheels`** (based on whether your new text is for a wheel, general text or a toast)
-* **Add the translations for all available language in each column (`en`, `da`, `nl` etc.)**
-* **If the translations has not already been approved, get the translations approved by xx**
+* **If the translations have not already been approved, get the translations approved by xx**
 
 ### Updating the ClimApp JSON translation file for the app
 **For developers** 
 * Convert the pane(s) with new information to a `.csv`-file by clicking *File -> Download -> Comma separated values (.csv)*
-* Save the file in the xx folder as:
-  * **text**: `climapp_translation_sheet_text.csv`
-  * **wheels**: `climapp_translation_sheet_wheels.csv`
-  * **toasts**: `climapp_translation_sheet_toasts.csv`
+* Save the file in the `translations` folder as (the automatically suggested title):
+  * **labels**: `climapp_translation_sheet - labels.csv`
+  * **sentences**: `climapp_translation_sheet - sentences.csv`
+  * **wheels**: `climapp_translation_sheet - wheels.csv`
+  * **toasts**: `climapp_translation_sheet - toasts.csv`
+  * **api**: `climapp_translation_sheet - api.csv`
+  * **feedback**: `climapp_translation_sheet - feedback.csv`
   * *this is important for the fiels to be able to be read by the python converter*
-* **Before converting the translations from CSV to JSON**
-  * Move the current `translations.json` file from: 
-     * `ClimApp\cordova\climapp\www\translations` to 
-     * `ClimApp\cordova\climapp\www\translations/arhcive`
 * **Run the `convertTranslationsCSVToJSON.py` file in** *ClimApp\cordova\climapp\www\translations*  (it will generate a `translations.json` file.)
   * *The log output from a successful run of the script is shown below*
-  * *Make sure that new languages are updated in all panes, for all values!*
+  * *Make sure that new languages are updated in all panes, for all values! (see the log to get an overview of the included languages)*
   * The script will tell you if something is off, check the log.
-* Run the application to test that the new translation have been added as expected
+* Run the application to test that the new translation have been added as expected.
+
+#### Backup
+When running `convertTranslationCSVToJSON.py` the old translation file will automatically be backed up in `translations/archive` folder using the current date.
+
 
 ![planning](https://github.com/frksteenhoff/ClimApp/blob/master/img/script_dump.PNG)
