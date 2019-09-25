@@ -19,7 +19,7 @@ This page gives an overview of all the tables in the ClimApp database.
 * [[Database update triggers]]
 
 ## Entity Relationship Diagram
-![Relationships between tables](https://github.com/frksteenhoff/ClimApp/blob/master/Conceptual%20drawings/erdiagram.PNG)
+![Relationships between tables](https://github.com/frksteenhoff/ClimApp/blob/master/img/snap_er_diagram.PNG)
 
 ### Generating ER diagram in PHPMyAdmin
 * Log in to PHPMyAdmin
@@ -64,8 +64,8 @@ This section includes all tables in the database their relations to other tables
 | wind_speed | decimal(6,3) | m/s |
 | humidity | decimal(3,2) | Value between 0 and 1 |
 | cloudiness |decimal(3,2)  | Value between 0 and 1 |
-| acclimatization | int(1)| 0 - not acclimatized, 1 - acclimatized (0 as default) |
 | activity_level | Text | Values: "low", "very low" "medium" "high" "very high" |
+| acclimatization | int(1)| 0 - not acclimatized, 1 - acclimatized (0 as default) |
 | temp_min | decimal(5,2) | Calculated minimal temperature. Stored in the database in Kelvin. |
 | temp_max | decimal(5,2) | Calculated minimal temperature. Stored in the database in Kelvin.  |
 
@@ -75,10 +75,13 @@ This section includes all tables in the database their relations to other tables
 | user_id :key:  | Varchar(50)| Global user id generated from device ID on Android from `user` table |
 | created_on :key: | timestamp  | Server time when user access app first time |
 | question_combo_id :microphone: | int | The reference to the question id in `feedback_questions` |
-| rating1    | int(1)     | Rating from 1-5 |
-| rating2    | int(1)     | Rating from 1-5 |
-| rating3    | int(1)     | Rating from 1-5 |
-| txt        | Text       | Additional (optional) free-text comment from user |
+| rating1    | int(1)      | Rating from 1-5 |
+| rating2    | int(1)      | Rating from 1-5 |
+| rating3    | int(1)      | Rating from 1-5 |
+| txt        | Text        | Additional (optional) free-text comment from user |
+| predicted  | Double(3,2) | Predicted thermal score |
+| perceived  | Double(3,2) | Perceived thermal score (a correction of the predicted score) |
+| mode       | Text        | Heat or cold mode |
 
 ### `feedback_questions`
 Table of the different question combination the user can be presented with. 3 is standard, but the number of question can be less.
@@ -90,3 +93,13 @@ Table of the different question combination the user can be presented with. 3 is
 | q1 | Text | 1st question to ask user |
 | q2 | Text | 2nd question to ask user |
 | q3 | Text | 3rd question to ask user |
+
+
+### `config`
+Table holding the value of the production API key.
+
+| Field name | Type | Description |
+|--|--|--|
+| prod | text  | A read-only key |
+
+
