@@ -25,6 +25,8 @@ The mobile application sends an HTTP request to the server through the PHP API. 
 * [[Database update triggers]]
 
 ## API
+**Current API version** `v1`
+
 Created on the server hosted by DTU Byg. All parameters are [shared preferences](https://github.com/frksteenhoff/ClimApp/wiki/Shared-preferences), each parameter links to the related preference description.
 
 Base URL: `https://climapp.byg.dtu.dk/ClimAppAPI/v1/ClimAppApi.php`
@@ -43,5 +45,6 @@ Base URL: `https://climapp.byg.dtu.dk/ClimAppAPI/v1/ClimAppApi.php`
 | https://climapp.byg.dtu.dk/ClimAppAPI/v1/ClimAppApi.php?apicall=getWeather         | `GET`  |    |
 | https://climapp.byg.dtu.dk/ClimAppAPI/v1/ClimAppApi.php?apicall=createFeedbackRecord  | `POST` |   [user_id](https://github.com/frksteenhoff/ClimApp/wiki/GUID), question_combo_id, rating1, rating2, rating3, txt  |
 | https://climapp.byg.dtu.dk/ClimAppAPI/v1/ClimAppApi.php?apicall=getFeedback        | `GET`  |    |
+| https://climapp.byg.dtu.dk/ClimAppAPI/v2/ClimAppApi.php?apicall=getIndoorPrediction | `POST`  |    |
 
 Localhost has been replaced by the DNS provided by DTU Byg IT.
