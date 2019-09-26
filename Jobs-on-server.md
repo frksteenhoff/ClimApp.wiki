@@ -11,11 +11,15 @@
 ### Prediction model logic
 API call: `getIndoorPrediction`
 Retrieved parameters:
+
+*input by users*
 * `wo` - windows open (0/1)
-* `trv` - thermostat level (1-5)
+* `trv` - thermostat level (-1-6) (close to fully open, currently in app from 1-5)
 * `cy` - construction year (1920-2010)
-* `fa` - floor area (40-200m^2)
+* `fa` - floor area (5-200m^2)
 * `no` - number of occupants (1-5 people)
+
+*from weather service*
 * `tao` - air temperature outside (degrees celcius) optimally 3 temperature values now and two current
 * `rho` - relative humidity outside (%)
 * `sr` - solar radiation (W/m^2)
