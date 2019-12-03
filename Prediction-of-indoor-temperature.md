@@ -1,4 +1,6 @@
 ### Prediction model logic
+ClimApp allows its users to predict the indoor temperature after providing some information about the environment they are in. The calculations to predict the temperature are performed on the DTU ClimApp server. When the user chooses to enable the indoor mode and has set all the needed parameters, an API call to the server triggers the prediction engine, which takes in the parameter and returns the predicted temperature in degrees Celsius.
+ 
 * API call: `getIndoorPrediction`
 * Retrieved parameters: `rho`, `sr`, `tao`, `wo`, `trv`, `cy`, `fa`, `no` (in this order, when sent to API)
 
