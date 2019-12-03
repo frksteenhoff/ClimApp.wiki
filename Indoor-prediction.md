@@ -16,3 +16,12 @@ Agreed upon with Jørn Toftum
 * `cy` - construction year (1920-2010)
 * `fa` - floor area (5-200m^2)
 * `no` - number of occupants (1-5 people)
+
+### Images of indoor mode
+![](https://github.com/frksteenhoff/ClimApp/blob/master/img/indoor.png)
+
+* Clearly marked with text `indoor`
+* Location and station information has been removed (could still be relevant to show)
+* Swipe is not possible as we are only working with the current situation
+* Images and information underneath temperature is adjusted to match indoor metrics
+* All content is based on user set values
