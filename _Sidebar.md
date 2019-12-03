@@ -7,7 +7,7 @@
 * [[Weather data]]
 * [[Shared preferences]]
 * [[Translation procedure]]
-* [[Indoor prediction]]
+* [[Prediction of indoor temperature]]
 
 **Testing**
   * [[Unit and UI testing of ClimApp]]
